@@ -90,3 +90,13 @@
 > - **VIX จะปิดต่ำกว่า 30** — trigger: intraday ตอนรัน 28.55 (ปิด 11-23 26.62)
 > - **IOT จะปิดเหนือ Kill $31.61** — trigger: intraday $38.645 (buffer +22.3%)
 
+
+### (rotated 2026-12-01)
+## 🔮 Today's Prediction (2026-11-28 เสาร์ — Prediction สำหรับปิดวันจันทร์ Nov 30 ET)
+
+> **Prediction Review (จาก 2026-11-27 — เทียบปิดศุกร์ Nov 27 ครึ่งวัน, Yahoo price_check.py [หลัก]):** ✅ AVGO ปิด $312.34 เหนือ Kill $297.77 | ✅ VIX ปิด 23.81 <30 | ✅ IOT ปิด $40.12 เหนือ Kill $31.61 — **Accuracy 3/3 (100%)** | ⚠️ prediction แบบ threshold ผ่านง่ายเมื่อตลาด rebound (S&P +1.60%, NASDAQ +2.31% เทียบ 11-25) — ไม่สะท้อน risk หาง
+>
+> **Prediction สำหรับปิดวันจันทร์ Nov 30 ET (grade ตอนรอบถัดไป):**
+> - **AVGO จะปิดเหนือ Kill $297.77** — trigger: ปิดศุกร์ $312.34 (buffer +4.89%); ผิดถ้าปิดต่ำกว่า $297.77 (ไม่ทำนายราคา)
+> - **VIX จะปิดต่ำกว่า 30** — trigger: ปิดศุกร์ 23.81
+> - **IOT จะปิดเหนือ Kill $31.61** — trigger: ปิดศุกร์ $40.12 (buffer +26.9%); Q3 FY27 earnings 12-03 ยังไม่ออก
