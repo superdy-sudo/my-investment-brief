@@ -100,3 +100,6 @@
 
 
 > **📌 2026-12-02 (พุธ, intraday ~09:35 ET เพิ่งเปิดตลาด — ราคา ณ ตอนรัน ไม่ใช่ปิด; % เทียบปิด Dec 1; price_check.py OK 2 endpoint):** IOT (Top Pick) **$40.47** (−0.05% จาก $40.49; kill buffer +28.0%) | Action ล่าสุดจาก [briefs/IOT-2026-11-14.md](briefs/IOT-2026-11-14.md) = 🟢 Buy/Starter (ถืออยู่) ไม่มี /brief ใหม่ → คง Top Pick, Conviction 8.0/10 | valuation ยัง Inconclusive | **Q3 FY27 earnings 2026-12-03 หลังปิด [หลัก PR บริษัท]** = Kill/Size-up checkpoint (พรุ่งนี้) | ไม่มี Watchlist ticker อื่นเป็น Buy เต็มรูปแบบ (ANT 🟠 Watch Provisional $109.65 −1.00%) (note 12-01 ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md))
+
+
+> **📌 2026-12-03 (พฤหัส, intraday ~09:36 ET — ราคา ณ ตอนรัน ไม่ใช่ปิด):** IOT (Top Pick) **$41.265** (+0.04%; kill buffer +30.5%) | Action ล่าสุด [briefs/IOT-2026-11-14.md](briefs/IOT-2026-11-14.md) = 🟢 Buy (Starter ถืออยู่) → คง Top Pick, Conviction 8.0/10 | valuation Inconclusive | **Q3 FY27 earnings คืนนี้หลังปิด [หลัก]** → รัน `/brief IOT` หลังงบออก | (note 12-02 ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md))

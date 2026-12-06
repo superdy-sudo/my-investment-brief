@@ -4,3 +4,6 @@
 
 
 > - **2026-12-02 (พุธ, intraday ~09:35 ET) Top-up Check ($110.89):** ไม่มี Watchlist ตัวใดเป็น 🟢 Buy เต็มรูปแบบ | **Size Up AVGO ไม่เข้าเกณฑ์:** buffer +14.0% (>10%) แต่ FV 2/3 แหล่งยังไม่ยืนยัน Cheap (conquest $174.8 Expensive จาก /brief AVGO 12-02, GF Fair) | **Size Up IOT ยังไม่ทำ:** valuation Inconclusive + รอ Q3 FY27 12-03 หลังปิด | NVDA/ANT Watch (Provisional) | GWRE Avoid (mechanical) → **ถือเงินสด $110.89 รอต่อ** (รอบ 12-01 ย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+
+
+> - **2026-12-03 (พฤหัส, intraday ~09:36 ET) Top-up Check ($110.89):** ไม่มี Watchlist ตัวใดเป็น 🟢 Buy เต็มรูปแบบ | **Size Up AVGO ไม่เข้าเกณฑ์:** buffer +14.8% แต่ FV 2/3 แหล่งยังไม่ยืนยัน Cheap (/brief AVGO 12-02) | **Size Up IOT รอ:** งบ Q3 FY27 ออกคืนนี้ + valuation Inconclusive → **ถือเงินสด $110.89** — ตัดสินใหม่หลังอ่านงบ IOT (รอบก่อนหน้าย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
