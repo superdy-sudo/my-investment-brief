@@ -426,4 +426,3 @@ Deep-dive ทบทวน **ABNB** (Watchlist) หลัง 3 ปีจาก pi
 ### 2026-11-23 — ANT/NVDA/AVGO: Steve Eisman "The AI Bubble Is A Massive Lie!"
 Eisman (ผู้ short subprime 2007) เอนไป "AI bubble" แต่ไม่แน่ใจหลัง midterm: ข้ออ้าง (ผู้พูดเอง [รอง] ไม่ได้ตรวจ) — Anthropic/OpenAI ไม่มี moat (โมเดลจีน open-weight ถูกกว่า), concentration risk (NVDA 10-Q: 70% รายได้จาก 5 ลูกค้า; Anthropic commitments ~$895B จาก S-1; Oracle backlog ครึ่งหนึ่งมาจาก OpenAI), AI capex เกินครึ่งของ GDP growth, FCF ของ Google/Amazon ติดลบ, midterm → data center ชะลอ; คิดว่า "AI doomer" เป็นกลยุทธ์ขอ regulation; พอร์ตเขา: ถือ NVDA แต่ short ครึ่ง (against the box), Visa/Moody's/MSFT/LLY — ชอบ duopoly (Visa/Moody's/S&P); picks & shovels (Cisco/Arista/Vertiv/GE Vernova ฯลฯ) — ใช้เป็นมุม bear เสริมให้ /brief ANT, /brief NVDA และ concentration risk ของ AVGO (Kill: hyperscaler ยกเลิก XPU) ไม่ใช่ trigger
 🔗 https://www.youtube.com/watch?v=4Unch--PmW0
-
