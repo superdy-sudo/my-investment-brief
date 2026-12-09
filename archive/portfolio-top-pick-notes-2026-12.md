@@ -2,3 +2,6 @@
 
 > **📌 2026-12-06 (อาทิตย์ — ราคาปิด 12-04):** 🏆 **Top Pick: ไม่มี** — IOT ($43.02, +2.87%) หลัง /brief [briefs/IOT-2026-12-06.md](briefs/IOT-2026-12-06.md) ปรับ Action เป็น 🟠 Watch (Provisional) → ไม่เข้าเกณฑ์ Buy/Starter (valuation Inconclusive, Q4 guide +23–24%, bear = Tie เอียง Bear) | ตรวจ Watchlist จาก log ล่าสุด: ไม่มีตัวที่เป็น Buy/Starter [อนุมาน — ไม่ได้เปิด brief ล่าสุดทุกตัว] | งบ Q3 FY27: rev $541.2M +30%, ARR +30% [หลัก PR] | IOT ยังถือต่อ ไม่ใช่สัญญาณขาย
 >
+
+> **📌 2026-12-08 (อังคาร ก่อนตลาดเปิด — ราคาปิด 12-07):** 🏆 **Top Pick: APH $76.15 (−4.01%)** 🔵 Starter (Conviction 8.0/10 ตามสูตร) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 38 วัน) | organic +37% [หลัก 8-K] | Valuation 🟡 Fair: Morningstar ~$95 [รอง ไม่ระบุวัน] / GF $80.21 (stale 09-23) | โซน "ย่อใกล้ GF $80" = อยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ | 🔧 แก้โน้ต 12-06 ที่ว่า "ไม่มี Top Pick": ครั้งนั้นอนุมานโดยไม่เปิด brief ครบ รอบนี้สแกน brief ล่าสุดทุกตัวแล้ว พบ Buy/Starter ตัวเดียวคือ APH
+>

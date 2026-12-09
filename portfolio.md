@@ -26,21 +26,21 @@
 
 > 📦 Top Pick daily notes ก่อนหน้า (2026-08-17 → 2026-10-13) ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md) — เก็บเฉพาะโน้ตล่าสุดไว้ที่นี่
 >
-> **📌 2026-12-08 (อังคาร ก่อนตลาดเปิด — ราคาปิด 12-07):** 🏆 **Top Pick: APH $76.15 (−4.01%)** 🔵 Starter (Conviction 8.0/10 ตามสูตร) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 38 วัน) | organic +37% [หลัก 8-K] | Valuation 🟡 Fair: Morningstar ~$95 [รอง ไม่ระบุวัน] / GF $80.21 (stale 09-23) | โซน "ย่อใกล้ GF $80" = อยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ | 🔧 แก้โน้ต 12-06 ที่ว่า "ไม่มี Top Pick": ครั้งนั้นอนุมานโดยไม่เปิด brief ครบ รอบนี้สแกน brief ล่าสุดทุกตัวแล้ว พบ Buy/Starter ตัวเดียวคือ APH
+> **📌 2026-12-09 (พุธ ก่อนตลาดเปิด — ราคาปิด 12-08):** 🏆 **Top Pick: APH $76.95 (+1.05%)** 🔵 Starter คงเดิม (Conviction 8.0/10) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 39 วัน) | Action ล่าสุดยังเป็น Starter ไม่เปลี่ยน | ราคา $76.95 ต่ำกว่า GF $80.21 (stale 09-23) = ยังอยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ
 >
 > 📦 โน้ต Top Pick ถึง 2026-10-21 ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md)
 >
 
 ---
 
-## 🔮 Today's Prediction (2026-12-08 อังคาร)
+## 🔮 Today's Prediction (2026-12-09 พุธ)
 
-> **Prediction Review (จาก 12-06):** ✅ VIX ปิด 12-07 <30 → 23.26 | ✅ IOT ปิด 12-07 เหนือ $39.51 → $42.15 | ⏳ AVGO ไม่ปิดต่ำกว่า Kill $297.77 → ยังรอ (12-07 ปิด $310.22, งบ 12-09 หลังปิด) — ที่ grade ได้ 2/2
+> **Prediction Review (จาก 12-08):** ✅ AVGO ไม่ปิดต่ำกว่า Kill $297.77 ในวัน 12-08 → ปิด $312.04 | ⏳ Fed ขึ้น 25bp (ประกาศ 12-09 14:00 ET) ยังรอ | ⏳ AVGO ปิด 12-09 ไม่ต่ำกว่า $297.77 ยังรอ | ⏳ AI semi Q4 FY26 โต ≥50% YoY ยังรอ PR 12-09 หลังปิด — grade ได้ 1/1
 >
 > **Prediction (grade รอบหน้า):**
-> - **Fed ขึ้นดอกเบี้ย 25bp วันที่ 12-09** — ผิดถ้าคงดอกเบี้ยหรือขึ้น 50bp (FedWatch ~94.6% [รอง 12-08])
-> - **AVGO ปิด 12-08 และ 12-09 ไม่ต่ำกว่า $297.77** — ผิดถ้าปิดวันใดต่ำกว่า
-> - **AVGO รายงาน AI semiconductor revenue Q4 FY26 โต ≥50% YoY (ไม่เข้าเกณฑ์ Kill)** — ดูจาก PR 12-09
+> - **Fed ขึ้นดอกเบี้ย 25bp วันที่ 12-09** — ผิดถ้าคงดอกเบี้ยหรือขึ้น 50bp (CME FedWatch ~94.6% [รอง 12-04])
+> - **AVGO ปิด 12-09 (ก่อนงบ) และ 12-10 (หลังงบ) ไม่ต่ำกว่า $297.77** — ผิดถ้าปิดวันใดต่ำกว่า
+> - **AVGO รายงาน AI semiconductor revenue Q4 FY26 ≥ $21.7B (guide) / โต ≥50% YoY** — ดู PR 12-09 หลังปิด [guide $21.7B +236% YoY รอง Fool]
 
 > 📦 Prediction เดิม (2026-09-16 → 2026-11-27) ย้ายไป [archive/portfolio-predictions-2026-09.md](archive/portfolio-predictions-2026-09.md) และ [archive/portfolio-predictions-2026-10.md](archive/portfolio-predictions-2026-10.md) — เก็บเฉพาะ Today's Prediction ล่าสุดไว้ที่นี่
 
@@ -48,12 +48,16 @@
 
 ## Holdings
 
+> **📈 Dec 8 (อังคาร) ปิด — รันพุธ 12-09 ก่อนตลาดเปิด; price_check.py OK 2 endpoint; % เทียบปิด Dec 7:** GWRE **$143.91** (+2.63%; buffer +66.9%) | PLTR **$184.42** (+3.86%; buffer +95.4%) | AVGO **$312.04** (+0.59%; buffer เหนือ Kill $297.77 **+4.8%** ⚠️) | IOT **$43.37** (+2.89%; buffer +37.2%) | **ตลาด [หลัก Yahoo]:** S&P 7,257.08 (+0.48%), NASDAQ 24,026.11 (+0.84%), 10Y 5.004% | VIX 22.71 ⚠️ script ขึ้น CHECK-DATE (prev close ไม่ตรงบันทึก 12-07 $23.26) → รอตรวจ ไม่ใช้เป็นหลัก | ⚠️ Anadolu Agency รายงานปิด 12-08 S&P −1.20%/NASDAQ −1.69% ขัดกับ Yahoo (+0.48%/+0.84%) — แหล่งเดียว [รอง] ไม่ใช้ | สาเหตุ PLTR/GWRE/IOT ขึ้น: ไม่พบสาเหตุเฉพาะตัวที่ยืนยันได้ (ตลาดรวมบวก) | **วันนี้ 12-09: Fed ตัดสินดอกเบี้ย (คาดขึ้น 25bp [รอง Morningstar/CME]) + AVGO Q4 FY26 earnings หลังปิด [หลัก IR PR 11-09]** — guide AI semi $21.7B (+236% YoY), revenue ~$34.8B, consensus EPS ~$3.82-3.83 [รอง Fool/MarketBeat]
+>
 > **📈 Dec 7 (จันทร์) ปิด — รันอังคาร 12-08 ก่อนตลาดเปิด; price_check.py OK 2 endpoint; % เทียบปิด Dec 4:** GWRE **$140.22** (+0.81%; buffer +62.7%) | PLTR **$177.56** (−0.20%; buffer +88.1%) | AVGO **$310.22** (−2.19%; buffer เหนือ Kill $297.77 **+4.2%** ⚠️) pre-market ~$312.50 | IOT **$42.15** (−2.02%; buffer +33.3%) | **ตลาด [หลัก Yahoo]:** S&P 7,222.54 (−1.02%), NASDAQ 23,826.04 (−1.49%), VIX 23.26 (+7.3%), 10Y 5.004% | สาเหตุ: ชิปนำลง หลัง NVDA ล่าช้า 10-Q + เปิดเผย material weakness [รอง fool.com + Yahoo 12-07]; AVGO ไม่พบสาเหตุเฉพาะตัว ลงตามกลุ่ม [รอง] | Fed ประชุม 12-08~09 คาดขึ้น 25bp [รอง] | **AVGO Q4 FY26 earnings 12-09 หลังปิด [หลัก IR PR 11-09]**
 >
 > 📦 Holdings daily log ถึง 2026-10-20 ย้ายไป [archive/portfolio-holdings-log-2026-10.md](archive/portfolio-holdings-log-2026-10.md)
 >
 >
-> อัปเดต Dec 7, 2026 ปิด | Total holdings (4 ตัว): **$461.07** | Unrealized P&L: **+$76.31 (+19.83%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$571.96** (เทียบ Dec 4 $575.46 = −$3.50) [คำนวณเอง]
+> อัปเดต Dec 8, 2026 ปิด | Total holdings (4 ตัว): **$474.32** | Unrealized P&L: **+$89.56 (+23.28%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$585.21** (เทียบ Dec 7 $571.96 = +$13.25) [คำนวณเอง]
+>
+> (ก่อนหน้า) อัปเดต Dec 7, 2026 ปิด | Total holdings (4 ตัว): **$461.07** | Unrealized P&L: **+$76.31 (+19.83%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$571.96** (เทียบ Dec 4 $575.46 = −$3.50) [คำนวณเอง]
 >
 > 📦 Holdings daily log ก่อนหน้า (ถึง 2026-10-13) ย้ายไป [archive/portfolio-holdings-log-2026-09.md](archive/portfolio-holdings-log-2026-09.md) (ถึง 09-30) และ [archive/portfolio-holdings-log-2026-10.md](archive/portfolio-holdings-log-2026-10.md) (Oct 1-3) — เก็บเฉพาะวันล่าสุดไว้ที่นี่
 >
@@ -69,10 +73,10 @@
 
 | Ticker | Shares | Buy Price | มูลค่า | P&L % | P&L USD | ราคาปัจจุบัน | Kill Buffer |
 |--------|--------|-----------|--------|--------|---------|--------------|------------|
-| GWRE | 0.7046022 (trim 30% executed) | $107.76 | **$98.80** | **+30.12% ✅** | +$22.87 | $140.22 | Kill $86.21 (**+62.7% ✅**, -20%) [Dec 7 ปิด; ห่าง TP1 $172.42 +23.0%; ARR +19% cc ≥15% ไม่ trigger Kill [หลัก PR 12-03]; growth <30% → ไม่ reset TP] — /brief 2026-10-01 = 🔴 Avoid (mechanical, style mismatch ไม่ใช่ Kill) |
-| PLTR | 1.0000000 | $118.00 | **$177.56** | **+50.47% ✅** | +$59.56 | $177.56 | Kill $94.40 (**+88.1% ✅**, -20%) [Dec 7 ปิด; ห่าง TP1 $233.85 +31.7%; Q3 US Comm +148% YoY [หลัก] คง TP เดิม ⚠️ จับตา TCV +6% / US Comm TCV +11%] |
-| AVGO | 0.2172321 | $372.21 (avg) | **$67.39** | **-16.65% ⚠️** | -$13.47 | $310.22 | Kill $297.77 (**+4.2% ⚠️ แคบมาก**, -20%) [Dec 7 ปิด -2.19% ตามกลุ่มชิป [รอง]; ไม่ขายอัตโนมัติ; **Q4 FY26 earnings 12-09 หลังปิด [หลัก IR PR 11-09]**; WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง] |
-| IOT 🆕 | 2.7834188 (Starter) | $39.51 | **$117.32** | **+6.68% ✅** | +$7.35 | $42.15 | Kill $31.61 (**+33.3% ✅**, -20%) [Dec 7 ปิด; Q3 FY27 rev +30% [หลัก PR] ไม่ trigger]; /brief 2026-12-07 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up (valuation Inconclusive) |
+| GWRE | 0.7046022 (trim 30% executed) | $107.76 | **$101.40** | **+33.77% ✅** | +$25.47 | $143.91 | Kill $86.21 (**+66.9% ✅**, -20%) [Dec 8 ปิด +2.63% (ไม่พบสาเหตุเฉพาะตัว); ห่าง TP1 $172.42 +19.8%; ARR +19% cc ≥15% ไม่ trigger Kill [หลัก PR 12-03]; growth <30% → ไม่ reset TP] — /brief 2026-10-01 = 🔴 Avoid (mechanical, style mismatch ไม่ใช่ Kill) |
+| PLTR | 1.0000000 | $118.00 | **$184.42** | **+56.29% ✅** | +$66.42 | $184.42 | Kill $94.40 (**+95.4% ✅**, -20%) [Dec 8 ปิด +3.86% (ไม่พบสาเหตุเฉพาะตัวที่ยืนยันได้); ห่าง TP1 $233.85 +26.8%; Q3 US Comm +148% YoY [หลัก] คง TP เดิม ⚠️ จับตา TCV +6% / US Comm TCV +11%] |
+| AVGO | 0.2172321 | $372.21 (avg) | **$67.79** | **-16.05% ⚠️** | -$13.07 | $312.04 | Kill $297.77 (**+4.8% ⚠️ แคบมาก**, -20%) [Dec 8 ปิด +0.59%; ไม่ขายอัตโนมัติ; **Q4 FY26 earnings 12-09 หลังปิด [หลัก IR PR 11-09]**; WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง] |
+| IOT 🆕 | 2.7834188 (Starter) | $39.51 | **$120.72** | **+9.64% ✅** | +$10.75 | $43.37 | Kill $31.61 (**+37.2% ✅**, -20%) [Dec 8 ปิด +2.89%; Q3 FY27 rev +30% [หลัก PR] ไม่ trigger]; /brief 2026-12-07 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up (valuation Inconclusive) |
 | ~~V~~ | ~~0.2287306~~ | ~~$323.00~~ | ✅ **ขายแล้ว Aug 17** @ $362.84 | Realized +$9.11 (+12.33%) | — | — | — |
 | ~~SPGI~~ | ~~0.1816941~~ | ~~$391.47*~~ | ✅ **ขายแล้ว Jul 14** @ $435.934 | Realized +$8.08 (+11.35%) | — | — | — |
 
@@ -91,7 +95,7 @@
 > 3. GWRE size-up ต้องรอ **Q4 FY26 earnings (Sep 2026) ยืนยัน record quarter ก่อน** เท่านั้น ห้าม size up ก่อนหน้านั้น
 > - **2026-07-14:** ประเมิน SKHY (SK hynix, เพิ่ง IPO) เป็นตัวเลือกใช้เงินก้อนนี้ → ผลคือ 🔴 Avoid (Compounder 1/5 — ดู briefs/SKHY-2026-07-14.md) ไม่ผ่านเกณฑ์ → ตัดสินใจถือเงินสดรอแทน
 > 📦 Top-up Check log ก่อนหน้า (2026-09-11 → 2026-10-02) ย้ายไป [archive/portfolio-cash-topup-log-2026-09.md](archive/portfolio-cash-topup-log-2026-09.md) (รวม 2026-10-02) — เก็บเฉพาะรอบล่าสุดไว้ที่นี่ (กฎ rotation ดู daily-brief SKILL)
-> - **2026-12-08 (ราคาปิด 12-07) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH เป็น 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +4.2% (<10%) + งบ 12-09 | IOT valuation Inconclusive | GWRE ผ่านเงื่อนไขตัวเลข (Cheap ตาม brief 10-01 แต่ MS FV เป็นค่าก่อนงบ, buffer +62.7%) แต่ไม่ size up เพราะ Action = Avoid (style mismatch) และเป็น Funding Candidate | PLTR ไม่เข้า: brief ล่าสุด 08-04 = Avoid (mechanical) และราคาสูงกว่า FV เดิม (MS $153 / GF $144.51 stale) → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+> - **2026-12-09 (ราคาปิด 12-08) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH = 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +4.8% (<10%) + งบวันนี้หลังปิด | IOT = 🟠 Watch (Provisional) valuation Inconclusive | GWRE Action = Avoid (style mismatch) + Funding Candidate | PLTR brief ล่าสุด 08-04 = Avoid (mechanical) ราคา $184.42 สูงกว่า FV เดิม (MS $153 / GF $144.51 stale) → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
 
 ---
 
@@ -250,6 +254,9 @@
 >
 >
 >
+> 🗒️ **2026-12-09 Watchlist snapshot (ราคาปิด 12-08; price_check.py OK 2 endpoint ทุกตัว ยกเว้น SEZL = query2-unavailable):** SMTC 99.97(-1.18%) LLY 1424.10(-0.31%) NVDA 129.86(-0.77%) VIAV 31.68(+5.53%) ZETA 35.13(+4.74%) PANW 471.11(+3.51%) APH 76.95(+1.05%) KKR 93.14 ASML 1329.57 TSM 337.64 DASH 174.04(-3.63%) KEYS 295.17 PWR 621.05 BE 188.74(-3.34%) CVNA 77.50(+4.05%) RDDT 96.70 P 112.43(+3.91%) AFRM 63.46 APP 433.38(**+11.40%**) BAM 53.86 AMAT 316.38 SOFI 13.08 TPG 47.85 RGLD 264.06 STRL 281.97 ABNB 185.76 TTMI 60.82 NTAP 176.27 MPWR 1299.29 HALO 100.62 AEIS 209.42 GKOS 265.27 CAI 18.22(+4.83%) ESI 31.74 CTRE 38.46 DY 172.89 AAON 86.49(+6.11%) BROS 36.82 FIGR 26.83 IOVA 6.68 ECG 82.08 CAVA 61.37 ELF 123.16 XMTR 113.79 NAVN 28.75 MWH 27.25 RYN 20.60 WHD 61.81 TVTX 55.82 BLLN 103.91(+5.20%) HTFL 45.32 LRCX 188.97 REGN 1060.48(+2.44%) NUE 263.76 ARXS 53.65(+4.17%) PB 67.37 U 52.31(+3.69%) MKSI 198.66 FIX 1137.95 MAIR 24.84 FROG 119.79(+7.62%) DOCN 78.89(+3.86%) ANT 116.80 STEP 44.80 POWL 159.12 LQDA 63.81 SEZL 149.31(-6.25%) | ขยับ >3% (ไม่ได้ค้นข่าว): APP VIAV FROG AAON BLLN CAI ZETA ARXS CVNA P DOCN U PANW DASH BE SEZL
+> 🗒️ **2026-12-09 Market Scan (Finviz 200 ตัว, scan_filter.py):** New Candidates (ยังไม่ผ่าน /brief): HHH $76.44, BWIN $32.22, CDNA $85.00, EQPT $16.81, LFTO $26.21 (ชุดเดียวกับ 12-08; ถัดไป TARS, PTRN) + NEVER-SEEN: CASY $720.50, ARQT $30.22 [Yahoo ราคาล่าสุด ณ ตอนรัน] | 🔁 Avoid Recheck: AVOID-NEEDS-READ ประเมินแล้ว — ไม่มีตัวเข้าเกณฑ์ครบ 3 ข้อ: L1 มี ❌ confirmed (SPCX KDP RKT INSM RKLB MCHP STLD VG HBAN GPN GH LSCC PAGP SNX J FTAI PAA BBIO SMCI IONQ CDE NLY QXO ASTS AGNC BMNR) | Avoid จาก TAM ❌ เชิงโครงสร้าง ไม่ใช่ growth (STX NBIX CORT MTSI ONTO SITM) | growth ที่ผ่าน screener มาจาก M&A/commodity ไม่ organic (EOG LNG ITT WAT OMC PR VNOM PNFP EXPD DINO) | RBRK ไม่ได้อ่านเต็ม (L2 2/5 มี ❌ ตาม brief 08-13 — ไม่เข้า recheck)
+> 🗒️ **2026-12-09 Catalyst Scan:** AMTM $24.87 (NEVER-SEEN) — สัญญา USAF ICBM สูงสุด $5.24B + หุ้น +20% หลังงบ Q4 [รอง Newsquawk/Stocktwits ยังไม่เทียบ PR] | SAIC (ไม่เคย brief) — +15.4% หลัง FQ3 beat + ยกguide 12-03 [รอง StockStory] — ทั้งคู่ราคาสะท้อนข่าวแล้ว ยังไม่ผ่าน /brief | Pre-Consensus v2: A) insider buying ไม่พบที่เทียบ Form 4 ได้ → ไม่จัดเป็น candidate | B) ไม่พบสัญญาณเดือน ธ.ค. 2026
 > 🗒️ **2026-12-08 /brief-due รอบ 3 (ราคาปิด 12-07):** CAVA/RYN/TVTX Watch→Avoid (Prov, รอตัดสินลบ) | XMTR Watch | ELF Watch — Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: CAI, IOVA, ECG, BLLN
 > 🗒️ **2026-12-08 /brief-due รอบ 2 (ราคาปิด 12-07):** TPG Watch→Avoid (Prov, รอตัดสินลบ) | SOFI Watch (Cheap) | CTRE Watch | STRL Watch | AEIS Watch — Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: CAI, IOVA, ECG, CAVA, ELF, XMTR, RYN, TVTX, BLLN
 > 🗒️ **2026-12-08 /brief-due (5 ตัว หลังงบ Q3; ราคาปิด 12-07):** ABNB Watch | PWR Watch (Prov) | CVNA Watch (Prov) | BE Watch (Prov) | RGLD Watch (Prov) — ไม่มีตัวขึ้นเป็น Buy/Starter, Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: SOFI, TPG, STRL, AEIS, CAI, CTRE, IOVA, ECG, CAVA, ELF, XMTR, RYN, TVTX, BLLN | NVDA (event) ยังไม่ได้ brief
