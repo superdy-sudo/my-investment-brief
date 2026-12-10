@@ -5,3 +5,6 @@
 
 > **📌 2026-12-08 (อังคาร ก่อนตลาดเปิด — ราคาปิด 12-07):** 🏆 **Top Pick: APH $76.15 (−4.01%)** 🔵 Starter (Conviction 8.0/10 ตามสูตร) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 38 วัน) | organic +37% [หลัก 8-K] | Valuation 🟡 Fair: Morningstar ~$95 [รอง ไม่ระบุวัน] / GF $80.21 (stale 09-23) | โซน "ย่อใกล้ GF $80" = อยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ | 🔧 แก้โน้ต 12-06 ที่ว่า "ไม่มี Top Pick": ครั้งนั้นอนุมานโดยไม่เปิด brief ครบ รอบนี้สแกน brief ล่าสุดทุกตัวแล้ว พบ Buy/Starter ตัวเดียวคือ APH
 >
+
+> **📌 2026-12-09 (พุธ ก่อนตลาดเปิด — ราคาปิด 12-08):** 🏆 **Top Pick: APH $76.95 (+1.05%)** 🔵 Starter คงเดิม (Conviction 8.0/10) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 39 วัน) | Action ล่าสุดยังเป็น Starter ไม่เปลี่ยน | ราคา $76.95 ต่ำกว่า GF $80.21 (stale 09-23) = ยังอยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ
+>

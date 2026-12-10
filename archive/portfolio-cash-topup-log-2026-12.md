@@ -11,3 +11,6 @@
 >
 
 > - **2026-12-08 (ราคาปิด 12-07) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH เป็น 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +4.2% (<10%) + งบ 12-09 | IOT valuation Inconclusive | GWRE ผ่านเงื่อนไขตัวเลข (Cheap ตาม brief 10-01 แต่ MS FV เป็นค่าก่อนงบ, buffer +62.7%) แต่ไม่ size up เพราะ Action = Avoid (style mismatch) และเป็น Funding Candidate | PLTR ไม่เข้า: brief ล่าสุด 08-04 = Avoid (mechanical) และราคาสูงกว่า FV เดิม (MS $153 / GF $144.51 stale) → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+
+> - **2026-12-09 (ราคาปิด 12-08) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH = 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +4.8% (<10%) + งบวันนี้หลังปิด | IOT = 🟠 Watch (Provisional) valuation Inconclusive | GWRE Action = Avoid (style mismatch) + Funding Candidate | PLTR brief ล่าสุด 08-04 = Avoid (mechanical) ราคา $184.42 สูงกว่า FV เดิม (MS $153 / GF $144.51 stale) → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+>
