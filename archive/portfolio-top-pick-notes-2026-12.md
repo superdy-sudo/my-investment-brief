@@ -8,3 +8,5 @@
 
 > **📌 2026-12-09 (พุธ ก่อนตลาดเปิด — ราคาปิด 12-08):** 🏆 **Top Pick: APH $76.95 (+1.05%)** 🔵 Starter คงเดิม (Conviction 8.0/10) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 39 วัน) | Action ล่าสุดยังเป็น Starter ไม่เปลี่ยน | ราคา $76.95 ต่ำกว่า GF $80.21 (stale 09-23) = ยังอยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ
 >
+
+> **📌 2026-12-10 (พฤหัส ก่อนตลาดเปิด — ราคาปิด 12-09):** 🏆 **Top Pick: APH $77.32 (+0.48%)** 🔵 Starter คงเดิม (Conviction 8.0/10) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 40 วัน) | Action ล่าสุดยังเป็น Starter ไม่เปลี่ยน (เช็ค brief ล่าสุดของ NVDA/KKR/TSM/CVNA/AFRM/NTAP แล้ว = Watch/Avoid ทั้งหมด) | ราคา $77.32 ต่ำกว่า GF $80.21 (stale 09-23) = ยังอยู่ในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ
