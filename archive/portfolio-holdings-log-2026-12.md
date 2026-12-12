@@ -27,3 +27,8 @@
 >
 > (ก่อนหน้า) อัปเดต Dec 8, 2026 ปิด | Total holdings (4 ตัว): **$474.32** | Unrealized P&L: **+$89.56 (+23.28%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$585.21** [คำนวณเอง]
 >
+
+
+## ย้ายมาเมื่อ 2026-12-12
+> **📈 Dec 9 (พุธ) ปิด — รันพฤหัส 12-10 ก่อนตลาดเปิด; price_check.py OK 2 endpoint ทุกตัว; % เทียบปิด Dec 8:** GWRE **$135.90** (−5.57%; buffer +57.6%) | PLTR **$188.41** (+2.16%; buffer +99.6%) | AVGO **$316.37** (+1.39%; buffer เหนือ Kill $297.77 **+6.2%** ⚠️; after-hours ~$325.02 ≈ +2.7% → buffer ~+9.2% [Yahoo extended-hours ตอนรัน]) | IOT **$41.72** (−3.80%; buffer +32.0%) | **ตลาด [หลัก Yahoo]:** S&P 7,258.07 (+0.01%), NASDAQ 24,063.38 (+0.16%), VIX 20.73 (−5.04%), 10Y 4.937% | **Fed ขึ้นดอกเบี้ย 25bp เป็น 4.00–4.25% (12-09)** [รอง CNBC/Forbes/Fox ตรงกัน] — ครั้งที่ 2 ของปี, dot plot median 4.6% สิ้นปี 2027 [รอง] | **AVGO Q4 FY26 (8-K 12-09) [หลัก SEC]:** revenue $35.44B +97% YoY, AI semi $22.3B +245% YoY (เกิน guide $21.7B), non-GAAP EPS $3.91, FCF $13.3B, dividend +11% เป็น $0.72; Q1 FY27 guide revenue $38.7B (+100%) AI semi $26.0B → Thesis Improved, Kill หลักไม่ trigger | GWRE −5.57% / IOT −3.80%: ค้นแล้วไม่พบสาเหตุเฉพาะตัวที่ยืนยันได้ (ข่าวที่เจอเป็นงบ 12-03/12-05 เก่า) [อนุมาน: software หลายตัวใน Watchlist ลงวันเดียวกัน — FROG −9.2%, PANW −3.2% — แหล่งเดียว ไม่ยืนยัน] | 🔧 TP Reset check AVGO: growth ผ่านและเร่งขึ้น แต่ **ไม่ reset** ตาม precedent 09-04 (reset จาก ~$316 → TP1 ~$475 ต่ำกว่า $558.32 = หดเป้า) คง TP1 $558.32/TP2 $744.42
+> (ก่อนหน้า) อัปเดต Dec 9, 2026 ปิด | Total holdings (4 ตัว): **$469.02** | Unrealized P&L: **+$84.23 (+21.89%)** (ต้นทุนรวม $384.78) + Cash Reserve **$110.89** | Total portfolio: **$579.91** (เทียบ Dec 8 $585.21 = −$5.30) [คำนวณเอง]

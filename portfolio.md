@@ -26,21 +26,21 @@
 
 > 📦 Top Pick daily notes ก่อนหน้า (2026-08-17 → 2026-10-13) ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md) — เก็บเฉพาะโน้ตล่าสุดไว้ที่นี่
 >
-> **📌 2026-12-11 (ศุกร์ ก่อนตลาดเปิด — ราคาปิด 12-10):** 🏆 **Top Pick: APH $73.26 (−5.25%)** 🔵 Starter คงเดิม (Conviction 8.0/10) — จาก [briefs/APH-2026-10-31.md](briefs/APH-2026-10-31.md) (อายุ 41 วัน) | ไม่มี brief ใหม่ของ Watchlist ตัวอื่นตั้งแต่ 12-10 → Action ไม่เปลี่ยน | ร่วงตามตลาดรวม (S&P −2.91%, ~95% ของ S&P ลง [รอง AP/Yahoo]) ไม่พบสาเหตุเฉพาะตัว [อนุมาน] | ราคาต่ำกว่า GF $80.21 (stale 09-23) มากขึ้น = ยังในโซน | ⚠️ Second Opinion Tie, TAM ❌ | ผิดได้ถ้า organic <30% ติด 2 ไตรมาส + datacom ชะลอ
+> **📌 2026-12-12 (เสาร์ ตลาดปิด — ราคาปิด 12-11):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter | เหตุผล: APH ถูก /brief 2026-12-11 ลดจาก 🔵 Starter → 🟠 Watch (Provisional — Valuation Inconclusive: MS ~$95 / GF $83.47 / conquest $44.32) [หลัก briefs/APH-2026-12-11.md] → หลุดเกณฑ์ Top Pick ตามกฎ 07-20 (Top Pick note 12-11 เช้าเขียนก่อน re-brief จึงล้าสมัย) | ตรวจ Layer 4 ล่าสุดของ Watchlist ทุกตัวแล้ว ไม่พบ 🔵/🟢 | APH ปิด 12-11 $74.54 (+1.75%) ยังอยู่ต่ำกว่า GF $83.47
 >
 > 📦 โน้ต Top Pick ถึง 2026-10-21 ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md)
 >
 
 ---
 
-## 🔮 Today's Prediction (2026-12-11 ศุกร์)
+## 🔮 Today's Prediction (2026-12-12 เสาร์ — ใช้ grade หลังตลาดเปิดจันทร์ 12-14)
 
-> **Prediction Review (จาก 12-10):** ✅ AVGO ปิด 12-10 $322.66 (+1.99%) สูงกว่า $316.37 [หลัก Yahoo] | ✅ AVGO ไม่ต่ำกว่า Kill $297.77 | ❌ S&P ปิด −2.91% (7,046.57) ลงเกิน −1% [หลัก Yahoo + รอง AP] — ผิดเพราะประเมินแรงขายจากความกังวลเงินเฟ้อ/ดอกเบี้ยหลัง Fed ขึ้นดอกเบี้ยต่ำไป — grade 2/3
+> **Prediction Review (จาก 12-11):** ✅ S&P ปิด 12-11 7,066.17 (+0.28%) ไม่ลงเกิน −1% [หลัก Yahoo price_check 2 endpoint] | ✅ AVGO ปิด $350.80 (+8.72%) เหนือ Kill $297.77 [หลัก Yahoo] | ✅ APH ปิด $74.54 ต่ำกว่า GF $80.21 [หลัก Yahoo] — grade 3/3
 >
-> **Prediction (grade รอบหน้า):**
-> - **S&P ปิด 12-11 ไม่ลงเกิน −1% อีกวัน** (futures เช้าศุกร์ลบเล็กน้อย [รอง Yahoo/AP]) — ผิดถ้าลง >1%
-> - **AVGO ปิด 12-11 เหนือ Kill $297.77** (buffer +8.4%) — ผิดถ้าปิดต่ำกว่า
-> - **APH ปิด 12-11 ยังต่ำกว่า GF $80.21 (อยู่ในโซน Starter)** — ผิดถ้าปิด ≥$80.21
+> **Prediction (grade รอบหน้า — ปิดจันทร์ 12-14):**
+> - **S&P ปิด 12-14 ไม่ลงเกิน −1%** (หลังเด้ง +0.28% ศุกร์ แต่เงินเฟ้อ 3.7%/Fed ขึ้นดอกเบี้ยยังเป็นความเสี่ยง [รอง]) — ผิดถ้าลง >1%
+> - **AVGO ปิด 12-14 เหนือ Kill $297.77** (buffer +17.8%) — ผิดถ้าปิดต่ำกว่า
+> - **VIX ปิด 12-14 ไม่เกิน 30** (ศุกร์ 23.25) — ผิดถ้าปิด >30
 
 > 📦 Prediction เดิม (2026-09-16 → 2026-11-27) ย้ายไป [archive/portfolio-predictions-2026-09.md](archive/portfolio-predictions-2026-09.md) และ [archive/portfolio-predictions-2026-10.md](archive/portfolio-predictions-2026-10.md) — เก็บเฉพาะ Today's Prediction ล่าสุดไว้ที่นี่
 
@@ -48,16 +48,18 @@
 
 ## Holdings
 
+> **📈 Dec 11 (ศุกร์) ปิด — รันเสาร์ 12-12 ตลาดปิด; price_check.py OK 2 endpoint ทุกตัว; % เทียบปิด Dec 10:** GWRE **$129.96** (−1.92%; buffer +50.7%) | PLTR **$179.83** (−0.57%; buffer +90.5%) | AVGO **$350.80** (+8.72%; buffer เหนือ Kill $297.77 **+17.8% ✅** แล้ว >10%) | IOT **$40.85** (+0.05%; buffer +29.2%) | **ตลาด [หลัก Yahoo]:** S&P 7,066.17 (+0.28%), NASDAQ 23,587.96 (+1.09%), VIX 23.25 (−11.36%; ตรงกับ prev close 26.23 ของ 12-10 ที่สคริปต์เตือนไว้), 10Y 4.883% | **AVGO +8.72%:** เด้งตามหุ้นชิปหลังเทขายพฤหัส (SOX +4.24%) + แรงหนุนหลังงบ Q4 FY26 (AI semi +245%, ยก AI outlook FY27) [รอง Motley Fool/Yahoo/Chip Dispatch/Tikr ตรงวัน] | ⚠️ ความเสี่ยงค้าง: AVGO ค้ำประกันมูลค่าฮาร์ดแวร์ AI ที่ปล่อยเช่าให้ลูกค้า early-stage 2 ราย (หนึ่งในนั้น Anthropic) + เงินเฟ้อ 3.7%/Fed [รอง] | GWRE/PLTR/IOT: ไม่มีข่าวเฉพาะตัว ขยับ <3% ไม่ search | ไม่มี earnings Holdings ใน 7 วัน
+>
 > **📈 Dec 10 (พฤหัส) ปิด — รันศุกร์ 12-11 ก่อนตลาดเปิด; price_check.py OK 2 endpoint ทุกตัว (ยกเว้น VIX); % เทียบปิด Dec 9:** GWRE **$132.50** (−2.50%; buffer +53.7%) | PLTR **$180.87** (−4.00%; buffer +91.6%) | AVGO **$322.66** (+1.99%; buffer เหนือ Kill $297.77 **+8.4%** ⚠️ ยัง <10%) | IOT **$40.83** (−2.13%; buffer +29.2%) | **ตลาด [หลัก Yahoo]:** S&P 7,046.57 (−2.91%), NASDAQ 23,334.34 (−3.03%), 10Y 4.929% | VIX 26.01 ⚠️ script CHECK-DATE (prev close 26.23 ไม่ตรงบันทึก 12-09 $20.73) → รอตรวจ | สาเหตุตลาด: ~95% ของหุ้นใน S&P ลง, Dow −3.1%; ข่าวชี้ความกังวลเงินเฟ้อยังสูง + กลัว Fed ขึ้นดอกเบี้ยต่อ + หุ้น AI อ่อน [รอง AP/Yahoo/CNBC — ค้น CPI วันนั้นไม่พบรายงานยืนยัน] | S&P ต่ำกว่า ATH 9.9% [รอง AP] | AVGO สวนตลาดหลังงบ [รอง AP] | PLTR −4.00%: ไม่พบสาเหตุเฉพาะตัวที่ยืนยันได้ — ลงตามตลาด [อนุมาน]
 >
-> **📈 Dec 9 (พุธ) ปิด — รันพฤหัส 12-10 ก่อนตลาดเปิด; price_check.py OK 2 endpoint ทุกตัว; % เทียบปิด Dec 8:** GWRE **$135.90** (−5.57%; buffer +57.6%) | PLTR **$188.41** (+2.16%; buffer +99.6%) | AVGO **$316.37** (+1.39%; buffer เหนือ Kill $297.77 **+6.2%** ⚠️; after-hours ~$325.02 ≈ +2.7% → buffer ~+9.2% [Yahoo extended-hours ตอนรัน]) | IOT **$41.72** (−3.80%; buffer +32.0%) | **ตลาด [หลัก Yahoo]:** S&P 7,258.07 (+0.01%), NASDAQ 24,063.38 (+0.16%), VIX 20.73 (−5.04%), 10Y 4.937% | **Fed ขึ้นดอกเบี้ย 25bp เป็น 4.00–4.25% (12-09)** [รอง CNBC/Forbes/Fox ตรงกัน] — ครั้งที่ 2 ของปี, dot plot median 4.6% สิ้นปี 2027 [รอง] | **AVGO Q4 FY26 (8-K 12-09) [หลัก SEC]:** revenue $35.44B +97% YoY, AI semi $22.3B +245% YoY (เกิน guide $21.7B), non-GAAP EPS $3.91, FCF $13.3B, dividend +11% เป็น $0.72; Q1 FY27 guide revenue $38.7B (+100%) AI semi $26.0B → Thesis Improved, Kill หลักไม่ trigger | GWRE −5.57% / IOT −3.80%: ค้นแล้วไม่พบสาเหตุเฉพาะตัวที่ยืนยันได้ (ข่าวที่เจอเป็นงบ 12-03/12-05 เก่า) [อนุมาน: software หลายตัวใน Watchlist ลงวันเดียวกัน — FROG −9.2%, PANW −3.2% — แหล่งเดียว ไม่ยืนยัน] | 🔧 TP Reset check AVGO: growth ผ่านและเร่งขึ้น แต่ **ไม่ reset** ตาม precedent 09-04 (reset จาก ~$316 → TP1 ~$475 ต่ำกว่า $558.32 = หดเป้า) คง TP1 $558.32/TP2 $744.42
 >
 > 📦 Holdings daily log ถึง 2026-10-20 ย้ายไป [archive/portfolio-holdings-log-2026-10.md](archive/portfolio-holdings-log-2026-10.md)
 >
 >
-> อัปเดต Dec 10, 2026 ปิด | Total holdings (4 ตัว): **$457.97** | Unrealized P&L: **+$73.21 (+19.03%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$568.86** (เทียบ Dec 9 $579.91 = −$11.05) [คำนวณเอง]
+> อัปเดต Dec 11, 2026 ปิด | Total holdings (4 ตัว): **$461.31** | Unrealized P&L: **+$76.55 (+19.90%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$572.20** (เทียบ Dec 10 $568.86 = +$3.34) [คำนวณเอง]
 >
-> (ก่อนหน้า) อัปเดต Dec 9, 2026 ปิด | Total holdings (4 ตัว): **$469.02** | Unrealized P&L: **+$84.23 (+21.89%)** (ต้นทุนรวม $384.78) + Cash Reserve **$110.89** | Total portfolio: **$579.91** (เทียบ Dec 8 $585.21 = −$5.30) [คำนวณเอง]
+> (ก่อนหน้า) อัปเดต Dec 10, 2026 ปิด | Total holdings (4 ตัว): **$457.97** | Unrealized P&L: **+$73.21 (+19.03%)** (ต้นทุนรวม $384.76) + Cash Reserve **$110.89** | Total portfolio: **$568.86** (เทียบ Dec 9 $579.91 = −$11.05) [คำนวณเอง]
+>
 >
 > 📦 Holdings daily log ก่อนหน้า (ถึง 2026-10-13) ย้ายไป [archive/portfolio-holdings-log-2026-09.md](archive/portfolio-holdings-log-2026-09.md) (ถึง 09-30) และ [archive/portfolio-holdings-log-2026-10.md](archive/portfolio-holdings-log-2026-10.md) (Oct 1-3) — เก็บเฉพาะวันล่าสุดไว้ที่นี่
 >
@@ -73,10 +75,10 @@
 
 | Ticker | Shares | Buy Price | มูลค่า | P&L % | P&L USD | ราคาปัจจุบัน | Kill Buffer |
 |--------|--------|-----------|--------|--------|---------|--------------|------------|
-| GWRE | 0.7046022 (trim 30% executed) | $107.76 | **$93.36** | **+22.96% ✅** | +$17.43 | $132.50 | Kill $86.21 (**+53.7% ✅**, -20%) [Dec 10 ปิด −2.50% ตามตลาด [อนุมาน]; ห่าง TP1 $172.42 +30.1%; ARR +19% cc ≥15% ไม่ trigger Kill [หลัก PR 12-03]; growth <30% → ไม่ reset TP] — /brief 2026-10-01 = 🔴 Avoid (mechanical, style mismatch ไม่ใช่ Kill) |
-| PLTR | 1.0000000 | $118.00 | **$180.87** | **+53.28% ✅** | +$62.87 | $180.87 | Kill $94.40 (**+91.6% ✅**, -20%) [Dec 10 ปิด −4.00% (ไม่พบสาเหตุเฉพาะตัว — ตลาดรวม −2.9%); ห่าง TP1 $233.85 +29.3%; Q3 US Comm +148% YoY [หลัก] คง TP เดิม ⚠️ จับตา TCV +6% / US Comm TCV +11%] |
-| AVGO | 0.2172321 | $372.21 (avg) | **$70.09** | **−13.31% ⚠️** | −$10.76 | $322.66 | Kill $297.77 (**+8.4% ⚠️ แคบ**, -20%) [Dec 10 ปิด +1.99% สวนตลาดหลังงบ; ไม่ขายอัตโนมัติ; **Q4 FY26: AI semi $22.3B +245% YoY [หลัก 8-K] → Thesis Improved, Kill หลักไม่ trigger**; คง TP (ไม่ reset); WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง] |
-| IOT 🆕 | 2.7834188 (Starter) | $39.51 | **$113.65** | **+3.34% ✅** | +$3.67 | $40.83 | Kill $31.61 (**+29.2% ✅**, -20%) [Dec 10 ปิด −2.13% ตามตลาด [อนุมาน]; Q3 FY27 rev +30% [หลัก PR] ไม่ trigger]; /brief 2026-12-07 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up (valuation Inconclusive) |
+| GWRE | 0.7046022 (trim 30% executed) | $107.76 | **$91.57** | **+20.60% ✅** | +$15.64 | $129.96 | Kill $86.21 (**+50.7% ✅**, -20%) [Dec 11 ปิด −1.92% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ห่าง TP1 $172.42 +32.7%; ARR +19% cc ≥15% ไม่ trigger Kill [หลัก PR 12-03]; growth <30% → ไม่ reset TP] — /brief 2026-10-01 = 🔴 Avoid (mechanical, style mismatch ไม่ใช่ Kill) |
+| PLTR | 1.0000000 | $118.00 | **$179.83** | **+52.40% ✅** | +$61.83 | $179.83 | Kill $94.40 (**+90.5% ✅**, -20%) [Dec 11 ปิด −0.57% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ห่าง TP1 $233.85 +30.0%; Q3 US Comm +148% YoY [หลัก] คง TP เดิม ⚠️ จับตา TCV +6% / US Comm TCV +11%] |
+| AVGO | 0.2172321 | $372.21 (avg) | **$76.21** | **−5.75% ⚠️** | −$4.65 | $350.80 | Kill $297.77 (**+17.8% ✅**, -20%) [Dec 11 ปิด +8.72% เด้งตามชิป+หลังงบ [รอง ≥2 แหล่งตรงวัน]; ไม่ขายอัตโนมัติ; **Q4 FY26: AI semi $22.3B +245% YoY [หลัก 8-K] → Thesis Improved, Kill หลักไม่ trigger**; คง TP (ไม่ reset); WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง] |
+| IOT 🆕 | 2.7834188 (Starter) | $39.51 | **$113.70** | **+3.39% ✅** | +$3.73 | $40.85 | Kill $31.61 (**+29.2% ✅**, -20%) [Dec 11 ปิด +0.05%; Q3 FY27 rev +30% [หลัก PR] ไม่ trigger]; /brief 2026-12-07 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up (valuation Inconclusive) |
 | ~~V~~ | ~~0.2287306~~ | ~~$323.00~~ | ✅ **ขายแล้ว Aug 17** @ $362.84 | Realized +$9.11 (+12.33%) | — | — | — |
 | ~~SPGI~~ | ~~0.1816941~~ | ~~$391.47*~~ | ✅ **ขายแล้ว Jul 14** @ $435.934 | Realized +$8.08 (+11.35%) | — | — | — |
 
@@ -95,7 +97,7 @@
 > 3. GWRE size-up ต้องรอ **Q4 FY26 earnings (Sep 2026) ยืนยัน record quarter ก่อน** เท่านั้น ห้าม size up ก่อนหน้านั้น
 > - **2026-07-14:** ประเมิน SKHY (SK hynix, เพิ่ง IPO) เป็นตัวเลือกใช้เงินก้อนนี้ → ผลคือ 🔴 Avoid (Compounder 1/5 — ดู briefs/SKHY-2026-07-14.md) ไม่ผ่านเกณฑ์ → ตัดสินใจถือเงินสดรอแทน
 > 📦 Top-up Check log ก่อนหน้า (2026-09-11 → 2026-10-02) ย้ายไป [archive/portfolio-cash-topup-log-2026-09.md](archive/portfolio-cash-topup-log-2026-09.md) (รวม 2026-10-02) — เก็บเฉพาะรอบล่าสุดไว้ที่นี่ (กฎ rotation ดู daily-brief SKILL)
-> - **2026-12-11 (ราคาปิด 12-10) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH $73.26 = 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +8.4% (<10%) + ยังไม่มี FV ใหม่หลังงบ (ล่าสุด 2/3 ไม่ Cheap) | IOT = 🟠 Watch (Provisional) | GWRE = Avoid (style mismatch) | PLTR $180.87 สูงกว่า FV เดิม → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+> - **2026-12-12 (ราคาปิด 12-11) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — ไม่มี Watchlist ตัวไหนเป็น 🟢 Buy (APH ลดเป็น Watch 12-11) | AVGO buffer +17.8% (>10%) thesis Improved แต่ยังไม่มี FV ใหม่หลังงบ/ราคา +8.72% วันเดียว ไม่เข้า Entry Zone ตาม FV → ไม่ size up | IOT = 🟠 Watch (Provisional) | GWRE = Avoid (style mismatch) | PLTR $179.83 สูงกว่า FV เดิม → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
 
 ---
 
@@ -198,6 +200,7 @@
 - ⚠️ **เฝ้าระวัง:** SBC (~19% revenue) ไม่ลดลงตาม guidance หรือเพิ่มขึ้นต่อเนื่อง
 - ⚠️ **เฝ้าระวัง:** Quectel single-supplier concentration risk เกิดปัญหา supply จริง
 - ⚠️ **เฝ้าระวัง:** ราคาลง >20% จากราคาซื้อ $39.51 (= ต่ำกว่า $31.61)
+- 🗒️ **Insider selling check 2026-12-11 [หลัก — SEC EDGAR Form 4]:** CEO Biswas + CTO Bicket ขายคนละ ~$9.8–9.9M 2 รอบ (11-10→12, 11-24→25) + Phillips $1.2M (12-04), Eltoukhy $0.3M, CAO Kirchhoff เล็กน้อย — ทุกรายการระบุ **Rule 10b5-1 plan ที่ตั้งไว้ 2025-09-29** (ผ่านทรัสต์ครอบครัว) | Materiality filter: (1) หลายคนพร้อมกัน ✅ (2) สัดส่วนต่อการถือทั้งหมด ⚪ (Form 4 ไม่แสดง Class B; บทความ The Inference [รอง] ว่าแผนร่วมเหลือ ~884K หุ้น) (3) ไม่ใช่ routine ❌ — เป็นแผนล่วงหน้า 14 เดือน → **ไม่ครบ 3 ข้อ = factual note ไม่ใช่ Bear Case, ไม่ใช่ Kill trigger**
 
 ### AVGO Kill Conditions
 - 🚨 **หลัก:** AI semiconductor revenue growth ต่ำกว่า 50% YoY ติด 2 ไตรมาส
@@ -254,19 +257,18 @@
 >
 >
 >
+> 🗒️ **2026-12-12 Watchlist snapshot (ราคาปิด 12-11; price_check.py OK 2 endpoint ทุกตัว; % เทียบปิด 12-10):** SMTC 104.20(+4.85%) LLY 1374.86 NVDA 127.53 VIAV 31.38(+3.56%) ZETA 34.20 PANW 439.82 APH 74.54 KKR 90.10 ASML 1313.11(+5.30%) TSM 330.97 DASH 172.37(+3.60%) KEYS 295.84 PWR 596.07 BE 175.94 CVNA 77.97(+4.98%) RDDT 94.78 P 105.23(−3.53%) AFRM 66.17(+7.35%) APP 448.53 BAM 51.21 AMAT 309.87(+4.37%) SOFI 12.74 TPG 44.57 RGLD 260.77 STRL 286.42(+4.30%) ABNB 189.61(+3.01%) TTMI 61.28 NTAP 164.13(−4.99%) MPWR 1361.21(+5.56%) HALO 100.24 AEIS 209.96 GKOS 255.85 CAI 16.25(−3.27%) ESI 30.56(+3.10%) CTRE 38.91 DY 172.73 AAON 85.62(+3.54%) BROS 33.83 FIGR 25.51(+7.59%) IOVA 6.50 ECG 81.46 CAVA 61.22 ELF 114.96 XMTR 103.07 NAVN 32.21 MWH 26.70 RYN 19.83 WHD 56.83(−7.09%) TVTX 55.47 BLLN 87.55(−2.80%) HTFL 41.00 LRCX 182.15 REGN 1041.10 NUE 251.41 ARXS 54.00(+3.45%) PB 64.42 U 52.69 MKSI 198.93(+3.74%) FIX 1098.47 MAIR 25.11 FROG 103.68 DOCN 74.01 ANT 121.64(+4.68%) STEP 42.70 POWL 148.78 LQDA 60.98(−4.39%) SEZL 151.50(+9.90%) | ตลาดเด้ง (NASDAQ +1.09%, SOX +4.24% [รอง]) — ไม่ค้นข่าวรายตัว ถือเป็นแรงเด้งทั้งตลาด [อนุมาน] | ⚠️ WHD −7.09% (ไม่พบสาเหตุเฉพาะตัว — ไม่ได้ค้น)
+> 🗒️ **2026-12-12 Market Scan (Finviz 200 ตัว, scan_filter.py):** New Candidates (ยังไม่ผ่าน /brief; ตามลำดับ mkt cap): CASY, LFTO, BWIN, HHH, CDNA (ถัดไป EQPT, ARQT, NP, TARS, HNI🆕NEVER-SEEN) — MENTIONED-NO-BRIEF ทั้งหมด ยกเว้น HNI | 🔁 Avoid Recheck: อ่าน Layer 4 ADI/HNGE (ครบ 90 วันวันนี้ 09-13) แล้ว — L1 สะอาดทั้งคู่ แต่ Avoid เดิมมาจาก **TAM ❌** (ADI ~$85-105B vs mkt cap ~$175B; HNGE 2.5-3.7x) ไม่ใช่ growth bar → ไม่เข้าข้อ 1 | MRVL/WDC/SCCO/SNDK 90d เช่นกัน เหตุผลเดิม TAM ❌/No Moat/commodity → ไม่เข้า | ที่เหลือ NEEDS-READ ชุดเดียวกับ 12-11 (ยังไม่ถึง 90d หรือเหตุผลเดิมยังอยู่) | UNCLEAR CVX/WELL/VMRK ไม่เข้า
+> 🗒️ **2026-12-12 Catalyst Scan:** ไม่พบ candidate ใหม่ที่น่าเชื่อถือ — ผลค้นเป็นสัญญาณกลาโหม (Amentum ICBM ≤$5.24B ซ้ำจาก 12-09, GD Abrams $5.35B, Air Force propulsion $16.1B 58 บริษัท) = mega-cap/ไม่ใช่ growth ≥30%; guidance raise: ไม่พบรายการลงวันที่ ธ.ค. 2026 ที่เชื่อถือได้ (Forgent Power ไม่ระบุวัน ไม่ใช้) [รอง] | Pre-Consensus v2: A) ไม่พบ insider buying ธ.ค. 2026 ที่ระบุ ticker/เทียบ Form 4 ได้ | B) ไม่ค้น (ไม่มีสัญญาณใหม่) | C) ไม่มีตัว sub-$20B ใหม่
+> 🗒️ **2026-12-12 Watchlist Due:** AMAT (stale 12-12 ครบวันนี้) | ใกล้ถึง: MKSI Investor Day 12-14, DASH/P stale 12-15, FIX/MAIR/FROG/DOCN stale 12-16, NUE stale 12-17, NAVN earnings ~กลาง ธ.ค. | event ค้าง: SMTC/NVDA/ASML/ANT/FIGR — รัน `/brief-due` ถ้าสนใจ
 > 🗒️ **2026-12-11 APH insider/8-K check [หลัก — SEC EDGAR]:** ผู้บริหารขายหลังงบ Q3 แบบ exercise option แล้วขาย (code M+S) **ไม่ระบุ 10b5-1**: CEO Norwitt 11-02 ขาย 799,576 หุ้น ~$66M @ ~$82.48 (option strike $11.19 หมดอายุ 2029) + ให้ 200K หุ้น — ยังถือ ~3.66M direct + 1.73M IRA (≈ขาย ~12.5% ของที่ถือรวม) | Luc Walter (Pres. HES) 11-27/30 ~$43M (ขายหุ้นเดิมเพิ่ม 177K นอกจาก option) | Straub (Pres. ISS) ~$21M, Silverman (EVP HR) ~$20M (เหลือหุ้นสามัญ 0), Ivas ~$8M (12-03) | CFO Lampo แค่ gift | Materiality: (1) หลายคน ✅ (2) สัดส่วน ⚠️ ปานกลาง (CEO ~12.5%; ส่วนใหญ่เป็นหุ้นจาก option) (3) ไม่มีคำอธิบาย routine ✅ → **เกือบครบ 3 ข้อ — ให้ใส่เป็นประเด็นเฝ้าระวังใน /brief APH รอบหน้า** | 8-K 11-24: ขยาย revolver $3B→$5B (ครบ 2031, undrawn) + CP program เป็น $5B — เพิ่มวงเงิน ไม่ใช่กู้จริง | Top Pick ยังคงตามกฎ (brief 10-31 = Starter) แต่ brief อายุ 41 วัน
 > 🗒️ **2026-12-11 /brief-due รอบ 2 (3 ตัว stale; ราคาปิด 12-10):** ARXS / U / MKSI → 🟠 Watch (Provisional) คงเดิมทั้ง 3 ไม่มีตัวขึ้น Buy/Starter — Top Pick ยังเป็น APH | MKSI Investor Day 12-14 (ไม่ใช่ CMD) | ยังค้าง: event SMTC/NVDA/ASML/ANT/FIGR, New Candidates CASY/BWIN/LFTO/HHH/CDNA
 > 🗒️ **2026-12-11 /brief-due (5 ตัว Due; ราคาปิด 12-10):** IOVA/ECG/BLLN (หลังงบ Q3) + MPWR/REGN (stale) → 🟠 Watch (Provisional) คงเดิมทั้ง 5 ไม่มีตัวขึ้น Buy/Starter — Top Pick ยังเป็น APH | ยังค้าง: ARXS (stale 11-30), U/MKSI (stale 12-06), event SMTC/NVDA/ASML/ANT/FIGR, New Candidates CASY/BWIN/LFTO/HHH/CDNA
 > 🗒️ **2026-12-11 Watchlist snapshot (ราคาปิด 12-10; price_check.py OK 2 endpoint ทุกตัว):** SMTC 99.38(-4.49%) LLY 1369.98 NVDA 125.57(-5.46%) VIAV 30.30(-6.65%) ZETA 34.09 PANW 439.12(-3.67%) APH 73.26(-5.25%) KKR 87.98(-5.29%) ASML 1247.01(-4.75%) TSM 324.26(-5.03%) DASH 166.38(-3.55%) KEYS 287.78(-4.29%) PWR 598.57(-6.52%) BE 180.31(-6.86%) CVNA 74.27 RDDT 93.52 P 109.08(-3.71%) AFRM 61.64 APP 438.37 BAM 50.98(-4.59%) AMAT 296.90(-8.92%) SOFI 12.65(-5.10%) TPG 43.94(-6.15%) RGLD 261.61(-3.55%) STRL 274.62(-8.13%) ABNB 184.07 TTMI 59.75(-6.33%) NTAP 172.75(-4.46%) MPWR 1289.46(-5.03%) HALO 100.88 AEIS 206.33 GKOS 254.74 CAI 16.80(-7.08%) ESI 29.64(-6.53%) CTRE 38.40 DY 169.90(-4.55%) AAON 82.69(-8.07%) BROS 33.13(-7.07%) FIGR 23.71(-8.03%) IOVA 6.62 ECG 79.94(-5.91%) CAVA 60.12(-3.14%) ELF 113.82(-7.21%) XMTR 100.50(-6.81%) NAVN 31.49(-6.94%) MWH 26.58(-6.41%) RYN 19.95(-3.81%) WHD 61.17(-4.91%) TVTX 54.72(-3.42%) BLLN 90.07(-9.71%) HTFL 41.33(-7.13%) LRCX 177.87(-7.22%) REGN 1035.60 NUE 252.93(-4.99%) ARXS 52.20 PB 65.36 U 52.49(-3.07%) MKSI 191.76(-5.16%) FIX 1078.59(-7.01%) MAIR 24.95(-3.78%) FROG 106.75 DOCN 75.82(-6.04%) ANT 116.20 STEP 42.34(-5.83%) POWL 147.35(**-11.98%**) LQDA 63.78 SEZL 137.85(-5.70%) | ตลาดรวม −2.9% ลงเกือบทั้ง Watchlist (>3% = 51 ตัว; ไม่ได้ค้นข่าวรายตัว — ถือเป็นแรงขายทั้งตลาด [อนุมาน]) | ⚠️ LRCX $177.87 เข้าใกล้เงื่อนไข re-check valuation (<~$175) | มีแค่ APP/GKOS บวก
 > 🗒️ **2026-12-11 Market Scan (Finviz 200 ตัว, scan_filter.py):** New Candidates (ยังไม่ผ่าน /brief; ตามลำดับ mkt cap): CASY, BWIN, LFTO, HHH, CDNA (ถัดไป EQPT, TARS, ARQT, NP, PTRN) — ทั้งหมด MENTIONED-NO-BRIEF (โน้ต scan เก่า, ไม่มี brief) | 🔁 Avoid Recheck: AVOID-NEEDS-READ ชุดเดียวกับ 12-09/12-10 ทุกตัว (ไม่มี brief ใหม่) — ไม่มีตัวเข้าเกณฑ์ครบ 3 ข้อ (เหตุผลเดิม: L1 ❌ / TAM ❌ เชิงโครงสร้าง / growth M&A-commodity / RBRK L2 ❌; UNCLEAR CVX/WELL/VMRK ไม่เข้า)
 > 🗒️ **2026-12-11 Catalyst Scan:** ไม่พบ candidate ใหม่ที่น่าเชื่อถือ — ผลค้นส่วนใหญ่เป็น defense: LDOS ยก guide (ไม่ใช่ growth ≥30%), KTOS (เคย Avoid L1), AMTM ซ้ำ (ยังไม่ผ่าน /brief), AEVEX (ข่าว พ.ย.) [รอง] | Pre-Consensus v2: A) ไม่พบ insider buying ธ.ค. 2026 ที่เทียบ Form 4 ได้ | B) ไม่พบสัญญาณ | C) ไม่มีตัว sub-$20B ใหม่
-> 🗒️ **2026-12-10 Watchlist snapshot (ราคาปิด 12-09; price_check.py OK 2 endpoint ทุกตัว):** SMTC 104.05(+4.08%) LLY 1407.69 NVDA 132.82 VIAV 32.46 ZETA 34.83 PANW 455.87(-3.23%) APH 77.32 KKR 92.89 ASML 1309.24 TSM 341.43 DASH 172.50 KEYS 300.67 PWR 640.31(+3.10%) BE 193.59 CVNA 75.94 RDDT 96.29 P 113.28 AFRM 62.40 APP 437.00 BAM 53.43 AMAT 325.98(+3.03%) SOFI 13.33 TPG 46.82 RGLD 271.24 STRL 298.91(+6.01%) ABNB 189.58 TTMI 63.79(+4.88%) NTAP 180.82 MPWR 1357.80(+4.50%) HALO 101.97 AEIS 210.93 GKOS 250.89(-5.42%) CAI 18.08 ESI 31.71 CTRE 38.51 DY 178.00 AAON 89.95(+4.00%) BROS 35.65(-3.18%) FIGR 25.78(-3.91%) IOVA 6.80 ECG 84.96(+3.51%) CAVA 62.07 ELF 122.66 XMTR 107.84(-5.23%) NAVN 33.84(**+17.70%**) MWH 28.40(+4.22%) RYN 20.74 WHD 64.33(+4.08%) TVTX 56.66 BLLN 99.76(-3.99%) HTFL 44.50 LRCX 191.72 REGN 1052.01 NUE 266.22 ARXS 53.03 PB 66.91 U 54.15(+3.52%) MKSI 202.20 FIX 1159.88 MAIR 25.93(+4.39%) FROG 108.80(-9.17%) DOCN 80.69 ANT 118.47 STEP 44.96 POWL 167.41(+5.21%) LQDA 64.09 SEZL 146.18 | ขยับ >3% (ไม่ได้ค้นข่าว ยกเว้น NAVN): NAVN FROG STRL GKOS XMTR POWL TTMI MPWR MAIR MWH WHD SMTC AAON BLLN FIGR U ECG PANW BROS PWR AMAT
-> 🗒️ **2026-12-10 Market Scan (Finviz 200 ตัว, scan_filter.py):** New Candidates (ยังไม่ผ่าน /brief): HHH, BWIN, CDNA, EQPT, LFTO (ชุดเดียวกับ 12-08/09) + CASY, ARQT, PTRN (MENTIONED-NO-BRIEF เฉพาะโน้ต scan) | 🔁 Avoid Recheck: AVOID-NEEDS-READ ชุดเดียวกับ 12-09 ทุกตัว (ประเมินแล้ว 12-09 ไม่มี brief ใหม่ในช่วง 1 วัน) — ไม่มีตัวเข้าเกณฑ์ครบ 3 ข้อ: L1 ❌ confirmed (SPCX KDP RKT INSM RKLB MCHP STLD VG HBAN GPN GH LSCC PAGP SNX J FTAI PAA BBIO SMCI IONQ CDE NLY QXO ASTS AGNC BMNR) | TAM ❌ เชิงโครงสร้าง (STX NBIX CORT MTSI ONTO SITM) | growth มาจาก M&A/commodity (EOG LNG ITT WAT OMC PR VNOM PNFP EXPD DINO) | RBRK L2 2/5 มี ❌ | UNCLEAR: CVX/WELL (เคยลบจาก Watchlist ตาม Final Check — commodity/REIT ไม่ organic), VMRK (organic ~2.4% เติบโตจาก merger) → ไม่เข้า recheck
-> 🗒️ **2026-12-10 Catalyst Scan:** ไม่พบ candidate ใหม่ที่น่าเชื่อถือ — AMTM (สัญญา USAF ICBM ≤$5.24B [รอง Newsquawk/Stocktwits]) ซ้ำจาก 12-09 ยังไม่ผ่าน /brief; ที่เหลือเป็น mega-cap/ไม่ใช่ growth (LMT, CVS, ULTA, FIVE) | Pre-Consensus v2: A) ไม่พบ insider buying ธ.ค. 2026 ที่เทียบ Form 4 ได้ | B) ไม่พบสัญญาณ | C) ไม่มีตัว sub-$20B ใหม่ | ⚠️ NAVN +17.70% วันเดียว: ไม่พบสาเหตุที่ยืนยันได้ — งบ FQ3 คาด 2026-12-16 หลังปิด [รอง Earnings Whispers]
-> 🗒️ **2026-12-08 /brief-due รอบ 3 (ราคาปิด 12-07):** CAVA/RYN/TVTX Watch→Avoid (Prov, รอตัดสินลบ) | XMTR Watch | ELF Watch — Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: CAI, IOVA, ECG, BLLN
-> 🗒️ **2026-12-08 /brief-due รอบ 2 (ราคาปิด 12-07):** TPG Watch→Avoid (Prov, รอตัดสินลบ) | SOFI Watch (Cheap) | CTRE Watch | STRL Watch | AEIS Watch — Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: CAI, IOVA, ECG, CAVA, ELF, XMTR, RYN, TVTX, BLLN
-> 🗒️ **2026-12-08 /brief-due (5 ตัว หลังงบ Q3; ราคาปิด 12-07):** ABNB Watch | PWR Watch (Prov) | CVNA Watch (Prov) | BE Watch (Prov) | RGLD Watch (Prov) — ไม่มีตัวขึ้นเป็น Buy/Starter, Top Pick ยังเป็น APH | ยังค้าง re-brief หลังงบ: SOFI, TPG, STRL, AEIS, CAI, CTRE, IOVA, ECG, CAVA, ELF, XMTR, RYN, TVTX, BLLN | NVDA (event) ยังไม่ได้ brief
 > 📦 Log 2026-12-06 → 2026-12-08 (Daily Brief/Market Scan/IOT brief 6 รายการ) ย้ายไป [archive/portfolio-watchlist-scan-log-2026-12.md](archive/portfolio-watchlist-scan-log-2026-12.md) (2026-12-11)
+> 📦 Log 2026-12-08 → 2026-12-10 (brief-due 3 รอบ + snapshot/Market Scan/Catalyst Scan 12-10) ย้ายไป [archive/portfolio-watchlist-scan-log-2026-12.md](archive/portfolio-watchlist-scan-log-2026-12.md) (2026-12-12)
 > 📦 Log 2026-11-27 → 2026-11-28 ย้ายไป [archive/portfolio-watchlist-scan-log-2026-11.md](archive/portfolio-watchlist-scan-log-2026-11.md) (2026-12-02)
 
 
@@ -353,6 +355,22 @@
 
 ## 📺 YouTube Digest — ลงทุน Diary
 
+### 2026-12-09 — AVGO/ANT/NVDA: OPENAI อาการเริ่มหนัก (ลงทุน Diary)
+ผู้พูดอ้าง WSJ ว่า OpenAI ไม่ถึงเป้ารายได้ภายใน ARR ~$50B แบน QoQ, compute commitment ~$750B, IPO valuation ถูกตัด $1.4T→$1.25T; gross margin Anthropic 85.7% vs OpenAI ~51% (ประมาณการ) [รอง ทั้งหมด] → supply chain compute (Nvidia/Oracle) เสี่ยงถ้า OpenAI สะดุด | เชื่อมกับความเสี่ยงค้าง 'OpenAI financing' ของ AVGO (ลูกค้า XPU) — ประเด็นให้ถามใน /brief AVGO: OpenAI คิดเป็นกี่ % ของ AI backlog; margin ANT ต้องตรวจกับ S-1/10-Q
+🔗 https://www.youtube.com/watch?v=Jcxs1plQIV4
+
+### 2026-12-05 — NVDA: CEO ที่สำคัญที่สุดในโลก (ลงทุน Diary)
+ประวัติ Jensen + key-man risk: กลับมาเป็น CEO ใน ~1 สัปดาห์หลังบอร์ดบอกว่าจะไม่นำกลับ, ประเด็นส่วนตัว/บุคคลที่อาจเกี่ยวกับจีนยังค้าง, Nvidia จะตั้ง Chief Compliance Officer ดูแลการส่งออกที่รายงานตรงต่อบอร์ด [รอง — ต้องตรวจกับ 8-K] — สอดคล้องกับ NVDA Watch (Provisional)
+🔗 https://www.youtube.com/watch?v=PqunYc3oAgk
+
+### 2026-12-08 — PANW: Cybersecurity มันยังไงซิ (ลงทุน Diary, Short)
+Anthropic ปล่อยงานวิจัยโจมตีรหัส post-quantum (ยังเป็นทฤษฎี); อ้าง Fanda ว่างบ PQC อาจเร่งเป็นปี 2027 แต่ยังเล็ก + ถ้า OpenAI/Anthropic ลงมาทำ security เอง CrowdStrike/Palo Alto ต้องระวัง; ผู้พูดว่ายังเร็วไปแต่ราคาขึ้นไปก่อนแล้ว [ความเห็น] — bear point เสริมสำหรับ PANW
+🔗 https://www.youtube.com/watch?v=By_RdDy8uG4
+
+### 2026-12-02 — PANW/ANT: DCA Diary EP18 (ลงทุน Diary)
+ผู้พูดอ้างว่า CrowdStrike จะซื้อ Zscaler แบบแลกหุ้น (1.135 CRWD/ZS, dilution ~15.9%) [รอง — ⚠️ ยังไม่ยืนยัน และขัดกับ Dam Investor ที่พูดว่า Cloudflare] → ถ้าจริง คู่แข่ง platform consolidation ของ PANW แข็งขึ้น; ผู้พูดมอง PANW น่าสนใจกว่าเพราะ consolidate มาก่อน | ซื้อ ANT เป็น 'hedge against everything' 1 หุ้น @ $89.82 (ไม่ใช่ core)
+🔗 https://www.youtube.com/watch?v=dFYdnZYxobY
+
 ### 2026-11-29 — NVDA: Nvidia ไม่เหมือนเดิม (ลงทุน Diary, Short)
 ผู้พูดว่า Jensen กลับมาเป็น CEO แล้วแต่งานยากขึ้น 3 เรื่อง: (1) สหรัฐออกกฎต้องขอใบอนุญาตส่งชิป AI ระดับสูงมาไทย+เพื่อนบ้าน 4 ประเทศ, Jefferies ประเมินรายได้เสี่ยง ~6-9% ปีงบ 2028 [รอง] (2) Big Tech ทำชิปเอง (Google ขาย TPU ให้คนนอก) + AI ช่วยย้ายโค้ดออกจาก CUDA (3) การสอบสวน/นัดให้ถ้อยคำต่อสภา — ตัวเลข/สถานะ CEO ยืนยันไม่ได้ ตรวจใน `/brief NVDA`
 🔗 https://www.youtube.com/watch?v=OB4IpspqGfI
@@ -377,27 +395,11 @@
 PLTR Commercial แซงรัฐบาลครั้งแรก, NDR 165% (ผู้พูดอ้าง [รอง]), TCV +6% (ตรงกับ 8-K ที่เรา log [หลัก]) ผู้บริหารอธิบายว่าดีล Sovereign AI เซ็นสัญญาสั้นก่อน, คอขวด FDE — ไม่ trigger Kill/ไม่ reset TP
 🔗 https://www.youtube.com/watch?v=mOb4mNVGxDY
 
-### 2026-10-31 — Anthropic S-1: หุ้น Anthropic มันยังไงซิ? (IPO The Series)
-ผู้พูดสรุป S-1 ของ Anthropic (ความเห็นช่อง + ตัวเลขจากผู้พูด ไม่ใช่ fact — ยังไม่ได้ตรวจ S-1): compute/infrastructure ~48% ของต้นทุน, สัญญา compute ระยะยาวที่ล็อกแน่นกับ **Broadcom**/Google/Amazon/Microsoft → เกี่ยวกับ **AVGO** (Holding) โดยอ้อม: เป็น demand จริงรองรับ แต่ยอดล็อกพึ่งพารายได้/เงินทุน Anthropic ที่ยังไม่พิสูจน์ (customer concentration) — ใช้เป็น input ใน /brief AVGO รอบถัดไป ต้องตรวจ 10-Q/S-1 เอง
-🔗 https://www.youtube.com/watch?v=YyJTGyBPq1A
-
-### 2026-10-21 — Demand มันจริงใช่มั้ย? งบ TSMC ASML Q3'26
-สรุปคำพูดผู้บริหาร ASML/TSMC (รอง — ฟังหูไว้หู): ASML ไม่รับ order 3-4 ปีข้างหน้า, ขึ้นราคาเครื่องผลิต, มัดจำ non-current liabilities +~€5B; TSMC โตเกิน 50% และเพิ่ม fab 3nm — ใช้เป็นหลักฐานทางอ้อมของ demand ฝั่ง AI ที่ **AVGO** อยู่ในห่วงโซ่ [อนุมาน — คลิปไม่ได้พูดถึง AVGO] ไม่แทน earnings ของ AVGO เอง
-🔗 https://www.youtube.com/watch?v=hP2WlZURS-0
-
-### 2026-10-10 — ZETA/SOFI/NVDA: พอร์ตเขียวต้องรีบขิง - ลงทุน Diary EP19
-อัปเดตพอร์ตส่วนตัวของเจ้าของช่อง (ความเห็นส่วนบุคคล): ถือ ZETA เป็นสัดส่วนใหญ่สุด (~12.6% ตามภาพในคลิป), ซื้อเพิ่ม Nvidia (ผ่าน DR) / Intel / Amazon, วิเคราะห์ SoFi เป็นตัวที่ยังขาดทุน — เปิด Shopify ใหม่ (Agentic Commerce) — ไม่ใช่ fact source ไม่กระทบ thesis ของเรา
-🔗 https://www.youtube.com/watch?v=jrNa_S6vBeE
-
-### 2026-10-07 — PLTR: หรือนี่คือ CEO ที่แปลกที่สุดในโลก? - Podcast กับ Paint
-เรื่องราว Alex Karp (CEO Palantir): เป็น Dyslexia, เรียนปรัชญาเยอรมนี, ก่อตั้งหลัง 9/11 กับ Peter Thiel, บริหารแบบ "ศิลปิน", ใช้ Forward Deployed Engineers, เลือกทำงานกับรัฐบาล — เป็นเรื่องบุคลิก/วัฒนธรรมผู้บริหาร (management quality) ไม่มีตัวเลขใหม่ ไม่กระทบ Kill Condition ของ PLTR
-🔗 https://www.youtube.com/watch?v=TCCVD5SqbaI
-
-### 2026-09-26 — PLTR/SPGI: จัดอันดับหุ้น Software (SAAS)
-เจ้าของช่องจัดอันดับหุ้น SaaS ตามความเห็นส่วนตัว (ไม่ใช้ valuation เป็นตัวตั้ง เน้น AI-relevance ระยะยาว) — ให้ **PLTR เกรด S** (สูงสุด, มองโอกาสเติบโตสูงมากจากธุรกิจรัฐบาล+data processing) และพูดถึง **SPGI** (sold position) ว่าฐานข้อมูล index แข็งแกร่งแต่ต้องเฝ้าระวัง spin-off — เป็นมุมมองเสริมเชิงบวกต่อ PLTR เท่านั้น ไม่ใช่ fact เชิงตัวเลข ไม่กระทบ thesis/Action ปัจจุบันของ PLTR (ประเด็นที่ portfolio กังวลอยู่คือ TAM ratio ไม่ใช่ AI-relevance ซึ่งวิดีโอนี้เห็นต่าง)
-🔗 https://www.youtube.com/watch?v=3_nFoKcrfGs
-
 ## 📺 YouTube Digest — The Dam Investor
+
+### 2026-12-10 — PLTR/PANW/ABNB/ANT: Shine Portfolio EP.17 (The Dam Investor)
+พอร์ต DCA ~+10% (ต้นทุน 5,027 → 5,571) YTD ~+13%; ตัวฉุด TSMC/ARM/Nvidia ตัวหนุน CrowdStrike/Palo Alto แต่กังวลว่า security แพงแล้ว (อ้าง Burry short [รอง]); รอบนี้ซื้อ PLTR (ท็อป ~12%), Snowflake, ANT (เดือนที่ 2), ABNB เล็กน้อย และหยุดซื้อ TSMC เพราะมองเซมิฯ ปีหน้าไม่ดี [ความเห็น]; ตั้งแต่ 1 ม.ค. 2027 จะเปิดพอร์ตจริง ~$150–200K | ⚠️ พูดถึงดีลควบรวม Zscaler ว่าเป็น Cloudflare — ขัดกับลงทุน Diary
+🔗 https://www.youtube.com/watch?v=wfd7wqaVBVw
 
 ### 2026-11-26 — PLTR: Shine Portfolio EP.16 (The Dam Investor)
 เจ้าของช่องขาย GitLab (-~10%) และเอาเงิน $221.35 (รายได้ YouTube $106 + เงินขาย + ปันผล) ซื้อ **PLTR** เพิ่ม → ขึ้นเป็นอันดับ 3 ของพอร์ต DCA (~10.4%) / ซื้อ TSM ไม่ซื้อ NVDA เพราะกังวลโมเดลจีนถูกบล็อก/การสอบสวน (ผู้พูดบอกเองว่าเป็นการคาดการณ์) — มุมมอง DCA ส่วนตัว ไม่ใช่ข้อมูลธุรกิจใหม่ ไม่กระทบ thesis PLTR
@@ -431,6 +433,14 @@ Deep-dive ทบทวน **ABNB** (Watchlist) หลัง 3 ปีจาก pi
 
 
 ## 📺 YouTube Digest — The Diary Of A CEO
+
+### 2026-12-03 — AVGO/NVDA/ANT/BE/REGN: Michael Cembalest (J.P. Morgan) 12 Predictions
+⚠️ JPM เป็นสปอนเซอร์รายการ + ร่วม underwrite IPO ANT | ข้ออ้าง [รอง]: hyperscaler เปลี่ยนจากใช้ FCF เป็นกู้ → credit spread ขึ้น; Nvidia ถือ ~30–35% ของสัญญา compute ล่วงหน้าของ frontier labs (ที่เหลือ AMD/**Broadcom**/Google/Amazon/Cerebras) และ lab หนึ่งย้าย accelerator ได้ใน 3 วัน → margin pressure ทั้งอุตสาหกรรม (ส่วนแบ่งหนุน AVGO แต่ switching cost ต่ำลงเหมือนกัน); NVDA ใช้ ~60% ของ op profit กับ circular financing; ชอบ AI equipment (GE Vernova, **Bloom Energy**), healthcare (หนุนมุม REGN), security & resilience; S&P ปี 2027 คาด 5–8% | ประเด็นให้ตรวจใน /brief AVGO และ NVDA
+🔗 https://www.youtube.com/watch?v=H09zz0PMOIQ
+
+### 2026-11-30 — ANT (tail risk ธีม AI): Nate Soares 'Turned Down $200M To Warn You'
+นักวิจัย AI safety (MIRI) ประเมินโอกาสสูญพันธุ์ 90%+ ถ้าไม่หยุด, superintelligence อาจมาใน 6–18 เดือน; อ้างว่า METR ประเมินการเร่งวิจัยด้วย AI ใน Anthropic แต่ Anthropic redact รายงาน 60 หน้า [รอง]; เรียกร้องข้อตกลง US–จีนและกฎจำกัดความสามารถ AI → ความเสี่ยงด้านนโยบาย/กฎหมายต่อ capex AI (AVGO/PLTR/ANT) — ความเห็น ไม่ใช่ trigger
+🔗 https://www.youtube.com/watch?v=RYn8d5hmKgw
 
 ### 2026-11-23 — ANT/NVDA/AVGO: Steve Eisman "The AI Bubble Is A Massive Lie!"
 Eisman (ผู้ short subprime 2007) เอนไป "AI bubble" แต่ไม่แน่ใจหลัง midterm: ข้ออ้าง (ผู้พูดเอง [รอง] ไม่ได้ตรวจ) — Anthropic/OpenAI ไม่มี moat (โมเดลจีน open-weight ถูกกว่า), concentration risk (NVDA 10-Q: 70% รายได้จาก 5 ลูกค้า; Anthropic commitments ~$895B จาก S-1; Oracle backlog ครึ่งหนึ่งมาจาก OpenAI), AI capex เกินครึ่งของ GDP growth, FCF ของ Google/Amazon ติดลบ, midterm → data center ชะลอ; คิดว่า "AI doomer" เป็นกลยุทธ์ขอ regulation; พอร์ตเขา: ถือ NVDA แต่ short ครึ่ง (against the box), Visa/Moody's/MSFT/LLY — ชอบ duopoly (Visa/Moody's/S&P); picks & shovels (Cisco/Arista/Vertiv/GE Vernova ฯลฯ) — ใช้เป็นมุม bear เสริมให้ /brief ANT, /brief NVDA และ concentration risk ของ AVGO (Kill: hyperscaler ยกเลิก XPU) ไม่ใช่ trigger
