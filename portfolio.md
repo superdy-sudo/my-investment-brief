@@ -81,7 +81,7 @@
 |--------|--------|-----------|--------|--------|---------|--------------|------------|
 | GWRE | 0.7046022 (trim 30% executed) | $107.76 | **$94.06** | **+23.89% ✅** | +$18.14 | $133.50 | Kill $86.21 (**+54.9% ✅**, -20%) [12-15 ปิด −1.66% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ปิด 12-14 $135.75; ห่าง TP1 $172.42 +29.2%; ARR +19% cc ≥15% ไม่ trigger Kill [หลัก PR 12-03]; growth <30% → ไม่ reset TP] — /brief 2026-10-01 = 🔴 Avoid (mechanical, style mismatch ไม่ใช่ Kill) |
 | PLTR | 1.0000000 | $118.00 | **$177.96** | **+50.81% ✅** | +$59.96 | $177.96 | Kill $94.40 (**+88.5% ✅**, -20%) [12-15 ปิด +1.18% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ห่าง TP1 $233.85 +31.4%; Q3 US Comm +148% YoY [หลัก] คง TP เดิม ⚠️ จับตา TCV +6% / US Comm TCV +11%] |
-| AVGO | 0.2172321 | $372.21 (avg) | **$76.02** | **−5.98% ⚠️** | −$4.84 | $349.95 | Kill $297.77 (**+17.5% ✅**, -20%) [12-15 ปิด +0.53% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ปิด 12-14 $348.12; ก่อนหน้า 12-11 +8.72% เด้งตามชิป+หลังงบ [รอง]; ไม่ขายอัตโนมัติ; **Q4 FY26: AI semi $22.3B +245% YoY [หลัก 8-K] → Thesis Improved, Kill หลักไม่ trigger**; คง TP (ไม่ reset); WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง] |
+| AVGO | 0.2172321 | $372.21 (avg) | **$76.02** | **−5.98% ⚠️** | −$4.84 | $349.95 | Kill $297.77 (**+17.5% ✅**, -20%) [12-15 ปิด +0.53% ไม่พบสาเหตุเฉพาะตัว [อนุมาน]; ปิด 12-14 $348.12; ก่อนหน้า 12-11 +8.72% เด้งตามชิป+หลังงบ [รอง]; ไม่ขายอัตโนมัติ; **Q4 FY26: AI semi $22.3B +245% YoY [หลัก 8-K] → Thesis Improved, Kill หลักไม่ trigger**; คง TP (ไม่ reset); WSJ OpenAI financing (Oct 8) ยังเป็นความเสี่ยงค้าง; **/brief 2026-12-16 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up: MS $625 [รอง] Cheap / GF $343.5 (08-21 stale) Fair / conquest $220 Expensive; Funding Source GWRE→AVGO ยังไม่ผ่านเกณฑ์] |
 | IOT 🆕 | 2.7834188 (Starter) | $39.51 | **$115.34** | **+4.88% ✅** | +$5.37 | $41.44 | Kill $31.61 (**+31.1% ✅**, -20%) [12-15 ปิด +1.89% (intraday ตอนเช้า +3.42% หดลง) ไม่พบสาเหตุที่ยืนยันได้; Q3 FY27 rev +30% [หลัก PR] ไม่ trigger]; /brief 2026-12-07 = 🟠 Watch (Provisional) ถือต่อ ไม่ size up (valuation Inconclusive) |
 | ~~V~~ | ~~0.2287306~~ | ~~$323.00~~ | ✅ **ขายแล้ว Aug 17** @ $362.84 | Realized +$9.11 (+12.33%) | — | — | — |
 | ~~SPGI~~ | ~~0.1816941~~ | ~~$391.47*~~ | ✅ **ขายแล้ว Jul 14** @ $435.934 | Realized +$8.08 (+11.35%) | — | — | — |
@@ -362,6 +362,10 @@
 
 ## 📺 YouTube Digest — ลงทุน Diary
 
+### 2026-12-16 — GOOGL (ทางอ้อม AVGO): ผู้พูดทบทวนที่ขาย GOOGL ครึ่งหนึ่ง (ลงทุน Diary)
+ผู้พูดบอก "อาจคิดผิด" เรื่องคนลาออก (Google ปล่อยโมเดลถี่) แต่ยังกังวล search/ads (paid clicks โต ~8% ชะลอ, AI Mode monetize ต่ำกว่า) และพูดถึงการพึ่ง Broadcom/Marvell/MediaTek ของ TPU [ผู้พูดอ้าง ยืนยันไม่ได้ ชื่อโมเดล/คนใน caption เพี้ยน] → GOOGL ไม่อยู่ในพอร์ต; ประเด็น TPU/Broadcom เกี่ยว AVGO ทางอ้อม ใช้ตรวจใน `/brief AVGO` (concentration ลูกค้า XPU) ไม่ใช่ trigger
+🔗 https://www.youtube.com/watch?v=Mnqk5rdZ6oc
+
 ### 2026-12-09 — AVGO/ANT/NVDA: OPENAI อาการเริ่มหนัก (ลงทุน Diary)
 ผู้พูดอ้าง WSJ ว่า OpenAI ไม่ถึงเป้ารายได้ภายใน ARR ~$50B แบน QoQ, compute commitment ~$750B, IPO valuation ถูกตัด $1.4T→$1.25T; gross margin Anthropic 85.7% vs OpenAI ~51% (ประมาณการ) [รอง ทั้งหมด] → supply chain compute (Nvidia/Oracle) เสี่ยงถ้า OpenAI สะดุด | เชื่อมกับความเสี่ยงค้าง 'OpenAI financing' ของ AVGO (ลูกค้า XPU) — ประเด็นให้ถามใน /brief AVGO: OpenAI คิดเป็นกี่ % ของ AI backlog; margin ANT ต้องตรวจกับ S-1/10-Q
 🔗 https://www.youtube.com/watch?v=Jcxs1plQIV4
@@ -398,11 +402,11 @@ Anthropic ปล่อยงานวิจัยโจมตีรหัส pos
 ผู้พูดอ้างว่า Democrat ชนะ House+Senate → นโยบายชะลอ/ทำให้สร้าง Data Center ยากขึ้น (โดยเฉพาะ Texas ~1 ใน 4 ของโปรเจกต์) กดกลุ่มเซมิ (ASML/TSMC ฯลฯ) ส่วน Hyperscaler ได้เปรียบ; 2028 คือจุดชี้วัดจริง — ข้ออ้างทั้งหมด [รอง] ความรู้การเมืองของผู้พูดน้อยตามที่บอกเอง เกี่ยวกับ AVGO ⚠️ price-watch / TSM, ASML, LRCX Watchlist ในแง่ narrative เท่านั้น ไม่ใช่หลักฐาน thesis เปลี่ยน
 🔗 https://www.youtube.com/watch?v=YmuV1Tr4Bug
 
-### 2026-11-05 — Pltr q3’26 มันยังไงซิ (Short, ลงทุน Diary)
-PLTR Commercial แซงรัฐบาลครั้งแรก, NDR 165% (ผู้พูดอ้าง [รอง]), TCV +6% (ตรงกับ 8-K ที่เรา log [หลัก]) ผู้บริหารอธิบายว่าดีล Sovereign AI เซ็นสัญญาสั้นก่อน, คอขวด FDE — ไม่ trigger Kill/ไม่ reset TP
-🔗 https://www.youtube.com/watch?v=mOb4mNVGxDY
-
 ## 📺 YouTube Digest — The Dam Investor
+
+### 2026-12-15 — PLTR/DASH: Stock Review 2026 Live (The Dam Investor)
+PLTR เป็นตัวใหญ่สุดตัวหนึ่งในพอร์ตผู้พูด (valuation แบบ EV/FCF forward 2028 ~20x ถ้า FCF ~15B+; ตัวเลขทั้งหมดเป็นคำพูด ยืนยันไม่ได้ ผู้พูดบอกเอง "อย่าเชื่อผม") ; DASH [อนุมาน — caption เรียกชื่อเพี้ยน พูดถึงบริษัทที่ซื้อ Deliveroo] โตราว ~25% organic ผู้พูดทยอยสะสม ยังไม่ทำ new high → ไม่เปลี่ยน Action ของเรา (DASH Watch Prov จาก brief-due 12-16); ยังเตือนเรื่องธนาคาร/เครดิต data center ที่ตก ผู้พูดก็ไม่ทราบสาเหตุ
+🔗 https://www.youtube.com/watch?v=Fac9V4-wbvk
 
 ### 2026-12-10 — PLTR/PANW/ABNB/ANT: Shine Portfolio EP.17 (The Dam Investor)
 พอร์ต DCA ~+10% (ต้นทุน 5,027 → 5,571) YTD ~+13%; ตัวฉุด TSMC/ARM/Nvidia ตัวหนุน CrowdStrike/Palo Alto แต่กังวลว่า security แพงแล้ว (อ้าง Burry short [รอง]); รอบนี้ซื้อ PLTR (ท็อป ~12%), Snowflake, ANT (เดือนที่ 2), ABNB เล็กน้อย และหยุดซื้อ TSMC เพราะมองเซมิฯ ปีหน้าไม่ดี [ความเห็น]; ตั้งแต่ 1 ม.ค. 2027 จะเปิดพอร์ตจริง ~$150–200K | ⚠️ พูดถึงดีลควบรวม Zscaler ว่าเป็น Cloudflare — ขัดกับลงทุน Diary
