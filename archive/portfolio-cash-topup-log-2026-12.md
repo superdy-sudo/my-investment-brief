@@ -20,3 +20,5 @@
 
 ## ย้ายมาเมื่อ 2026-12-12
 > - **2026-12-11 (ราคาปิด 12-10) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — APH $73.26 = 🔵 Starter ไม่ใช่ 🟢 Buy | AVGO buffer +8.4% (<10%) + ยังไม่มี FV ใหม่หลังงบ (ล่าสุด 2/3 ไม่ Cheap) | IOT = 🟠 Watch (Provisional) | GWRE = Avoid (style mismatch) | PLTR $180.87 สูงกว่า FV เดิม → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
+
+> - (รอบก่อน) > - **2026-12-12 (ราคาปิด 12-11) Top-up Check ($110.89):** ไม่มีตัวเข้าเกณฑ์ — ไม่มี Watchlist ตัวไหนเป็น 🟢 Buy (APH ลดเป็น Watch 12-11) | AVGO buffer +17.8% (>10%) thesis Improved แต่ยังไม่มี FV ใหม่หลังงบ/ราคา +8.72% วันเดียว ไม่เข้า Entry Zone ตาม FV → ไม่ size up | IOT = 🟠 Watch (Provisional) | GWRE = Avoid (style mismatch) | PLTR $179.83 สูงกว่า FV เดิม → **ถือเงินสด $110.89** (รอบก่อนย้ายไป [archive/portfolio-cash-topup-log-2026-12.md](archive/portfolio-cash-topup-log-2026-12.md))
