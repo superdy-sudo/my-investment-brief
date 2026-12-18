@@ -103,3 +103,9 @@
 
 
 > **📌 2026-12-03 (พฤหัส, intraday ~09:36 ET — ราคา ณ ตอนรัน ไม่ใช่ปิด):** IOT (Top Pick) **$41.265** (+0.04%; kill buffer +30.5%) | Action ล่าสุด [briefs/IOT-2026-11-14.md](briefs/IOT-2026-11-14.md) = 🟢 Buy (Starter ถืออยู่) → คง Top Pick, Conviction 8.0/10 | valuation Inconclusive | **Q3 FY27 earnings คืนนี้หลังปิด [หลัก]** → รัน `/brief IOT` หลังงบออก | (note 12-02 ย้ายไป [archive/portfolio-top-pick-notes-2026-08-09.md](archive/portfolio-top-pick-notes-2026-08-09.md))
+
+
+<!-- ย้ายจาก portfolio.md 2026-12-18 -->
+> **📌 2026-12-16 (รันซ้ำเย็นไทย — ราคาปิด 12-15 ET final):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter (ไม่มี /brief ใหม่ตั้งแต่ 12-12; APH = Watch Provisional, TARS/NP/LFTO/CDNA/HHH = Watch Provisional) | APH ปิด 12-15 $70.39 (−3.24%) ต่ำกว่า GF $83.47
+>
+> **📌 2026-12-12 (เสาร์ ตลาดปิด — ราคาปิด 12-11):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter | เหตุผล: APH ถูก /brief 2026-12-11 ลดจาก 🔵 Starter → 🟠 Watch (Provisional — Valuation Inconclusive: MS ~$95 / GF $83.47 / conquest $44.32) [หลัก briefs/APH-2026-12-11.md] → หลุดเกณฑ์ Top Pick ตามกฎ 07-20 (Top Pick note 12-11 เช้าเขียนก่อน re-brief จึงล้าสมัย) | ตรวจ Layer 4 ล่าสุดของ Watchlist ทุกตัวแล้ว ไม่พบ 🔵/🟢 | APH ปิด 12-11 $74.54 (+1.75%) ยังอยู่ต่ำกว่า GF $83.47
