@@ -223,6 +223,27 @@ python .claude/skills/daily-brief/scan_filter.py < scan.txt
 
 ---
 
+### 🏦 13F Quality-Fund Scan (2026-12-18) — แหล่งหา candidate เสริม (คนละมุมกับ Finviz)
+
+**เหตุผลที่เพิ่ม:** Finviz screener (`sales QoQ >30%`) ใช้ตัวเลขย้อนหลังอย่างเดียวและ pool ซ้ำกับที่ brief ไปแล้วเกือบหมด (2026-12-18 เหลือ New Candidate แค่ 1 ตัว) ส่วน CLAUDE.md ระบุ "Quality Fund 13F" เป็น primary screener มาตลอดแต่ไม่เคยถูก implement — scan นี้ดึง 13F-HR จาก SEC EDGAR [หลัก] ของ 9 กองทุน (quality: Berkshire, Fundsmith, Akre, Polen | growth: Baillie Gifford, Coatue, Altimeter, Durable, Lone Pine) แล้วหาหุ้นที่หลายกองทุนถือร่วมกัน หรือกองทุนเพิ่งซื้อ/เพิ่มสถานะ (NEW/ADD ≥20% shares)
+
+```bash
+python .claude/skills/daily-brief/scan_13f.py --classify     # ใช้ cache ใน .claude/state/13f-cache.json; ดึงใหม่เฉพาะเมื่อมี 13F-HR ฉบับใหม่
+```
+- ครั้งแรก/เมื่อมี filing ใหม่ใช้เวลา ~3-4 นาที (rate limit ของ OpenFIGI); ครั้งถัดไปที่ cache ยังใหม่เร็วมาก
+- ข้อมูลเปลี่ยนแค่**ไตรมาสละครั้ง** (ยื่นภายใน ~45 วันหลังสิ้นไตรมาส: Q4 → ~14 ก.พ.) → รันได้ **สัปดาห์ละครั้ง หรือเมื่อ Full Brief ถูกเรียกหลังมี filing ใหม่** ไม่ต้องรันทุกวัน
+- ใช้ `--refresh` บังคับดึงใหม่ทั้งหมด | `--min-funds N` `--min-weight X` ปรับเกณฑ์ | ถ้าจะเพิ่ม/เปลี่ยนกองทุน แก้ dict `FUNDS` ในสคริปต์ (ต้องยืนยัน CIK กับ `data.sec.gov/submissions/CIK##########.json` ก่อนทุกครั้ง ห้ามเดา CIK)
+
+**วิธีใช้ผล (ใช้กฎเดียวกับ Market Scan):**
+- `NEVER-SEEN`, `MENTIONED-NO-BRIEF` → **13F Candidates** (โชว์สูงสุด 5 ตัว เรียงตาม score ของสคริปต์) แนะนำรัน `/brief TICKER` — **ห้ามข้าม 4-Layer** กองทุนถือ ≠ thesis ถูก
+- `HOLDING/WATCHLIST`, `BRIEFED-ACTIVE`, `AVOID-TOO-RECENT` → ตัดออก
+- `AVOID-NEEDS-READ`/`UNCLEAR` → เปิดอ่าน brief เดิมเอง; **13F ไม่ใช่หลักฐานว่า growth กลับมา** จึงไม่ปลด Avoid เดิมโดยอัตโนมัติ — ถ้า Avoid เดิมมาจาก growth/valuation ล้วนๆ (Layer 1 สะอาด) และ ≥90 วัน ให้ใส่ไว้ใน "🔁 Avoid Recheck Candidates" โดยระบุว่าสัญญาณมาจาก 13F ไม่ใช่ Finviz
+- Layer 1 ❌ confirmed เดิม (เช่น No Moat) → ตัดถาวรเหมือนเดิม
+
+**ข้อจำกัดที่ต้องบอกผู้ใช้เสมอเมื่อแสดงผล:** (1) ข้อมูล ณ สิ้นไตรมาสที่ระบุ ล่าช้าได้ถึง ~45 วัน กองทุนอาจขายไปแล้ว (2) เห็นเฉพาะ long equity ที่ US-listed (3) น้ำหนักของ NEW/ADD ในพอร์ตใหญ่ (เช่น Polen/Baillie Gifford ถือ 250+ ตัว) ที่ 0.0% เป็น noise ไม่ใช่สัญญาณ (4) ticker แปลงจาก CUSIP ผ่าน OpenFIGI — ตัด ETF/ADR/ต่างประเทศออกตามกฎ US only (5) ใช้ป้าย `[หลัก]` ได้เฉพาะ "กองทุน X รายงานถือ Y% ณ ไตรมาส Z" ไม่ใช่ข้อสรุปเรื่องคุณภาพหุ้น
+
+---
+
 ### 2. ตอบ 4 คำถามต่อ Holding ทุกตัว
 
 ```
@@ -366,6 +387,7 @@ Comment ระบบ: [thesis ตัวไหนเปลี่ยนหรื�
 🔁 Avoid Recheck: [TICKER1 — เคย Avoid วันที่/เหตุผลเดิมสั้นๆ, ...] (เข้าเกณฑ์ recheck ครบ 3 ข้อ — ยังไม่ผ่าน /brief) | **ต้องแสดงบรรทัดนี้ทุกครั้ง (2026-10-31)** เลือกอย่างใดอย่างหนึ่ง: "ประเมินแล้ว N ตัว (AVOID-NEEDS-READ: [รายชื่อ]) ไม่มีตัวเข้าเกณฑ์ — [เหตุผลสั้นๆ ต่อตัว]" หรือ "ไม่ได้เช็ค — [เหตุผล]" ห้ามเขียน "ไม่มีตัวเข้าเกณฑ์" ลอยๆ โดยไม่ได้อ่าน brief เดิม
 🆕 Catalyst Scan: [TICKER1 — catalyst สั้นๆ 1 บรรทัด, ...] (จากข่าว ไม่ใช่ growth screener — ยังไม่ผ่าน /brief) หรือ "ไม่พบ catalyst candidate ที่น่าเชื่อถือวันนี้"
 🧪 Pre-Consensus Scan (v2, ทดลอง): [TICKER1 — sub-scan A/B/C + สัญญาณสั้นๆ 1 บรรทัด, ...] (speculative สูงกว่า Catalyst Scan ปกติ — ยังไม่ผ่าน /brief) หรือ "ไม่พบสัญญาณ pre-consensus ที่น่าเชื่อถือวันนี้"
+🏦 13F Scan: [TICKER1 — กองทุนที่ถือ/NEW/ADD + ไตรมาส, ...] (จาก 13F ล่าสุด ณ [quarter] — ยังไม่ผ่าน /brief) หรือ "ไม่รันวันนี้ (cache ยังเป็นไตรมาสล่าสุด — ดูผลล่าสุดใน portfolio.md)" — ระบุข้อจำกัด 45 วันเสมอ
 
 🎯 สิ่งที่จะทำให้เปลี่ยนใจ
    • [trigger 1 — เช่น earnings/event ที่รอผล]
