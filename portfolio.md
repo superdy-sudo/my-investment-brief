@@ -2,23 +2,18 @@
 
 > daily-brief จะ update ราคาปัจจุบัน + P&L + thesis status ทุกวันอัตโนมัติ
 
-## 🎯 Investment Style (เปลี่ยน 2026-07-14): Aggressive Growth — Target 100%/ปี
-> เปลี่ยนจาก quality-compounder กระจาย 5 ตัวน้ำหนักใกล้เคียงกัน → **aggressive growth แบบ concentrate** ในตัวที่ conviction สูงสุด
-> - Growth bar (ใช้คัดหุ้นใหม่ผ่าน `/brief`): revenue growth ≥30% YoY หรือ accelerating (ยกจาก ≥15%)
-> - ⚠️ Holdings เดิม (V) เป็นสาย defensive/quality — thesis ยังไม่พัง ไม่ได้ trigger ให้ขาย แต่ growth ไม่ตรง style ใหม่แล้ว → ให้พิจารณาตอนมี TP/kill/earnings แทนที่จะ hold ระยะยาวต่อแบบเดิม (การขาย/ปรับพอร์ตจริงต้องให้ผู้ใช้สั่งเอง)
-
-**🔒 Holdings Cap ≤5 ตัว (2026-08-04) — หา 5 ตัวที่ดีจริงแล้วถือต่อจนถึงเป้าขาย ไม่ใช่ไล่หาตัวใหม่เพิ่มเรื่อยๆ:**
-> - เป้าหมายคือคัด **5 ตัวที่ conviction สูงสุด** แล้ว**เติมเงิน (size up)** ในตัวที่ thesis ยังแข็งแรงจนถึง TP ไม่ใช่กระจายออกไปเรื่อยๆ ทุกครั้งที่เจอตัวใหม่ผ่านเกณฑ์
-> - **Holdings จริง (เงินลงแล้ว) ห้ามเกิน 5 ตัว** — ถ้าจะซื้อตัวใหม่เข้า Holdings ต้องมีสล็อตว่าง (ขาย/Kill ตัวเดิมออกก่อน) หรือใช้เป็น size-up ของตัวที่ถืออยู่แล้วแทน
-> - **Watchlist ≠ Holdings** — Market Scan/Catalyst Scan ยังสแกนทุกวันได้ตามปกติเพื่อหา "ตัวสำรอง" ไว้เผื่อสล็อตว่าง (เช่น ตอน Kill trigger หรือถึง TP2 ขายหมด) แต่**ไม่ต้องรีบซื้อเข้า Holdings ทันทีที่เจอตัวผ่านเกณฑ์** ถ้า 5 สล็อตเต็มอยู่แล้วและตัวที่ถืออยู่ thesis ยังดี
-> - **Cash Reserve** ควรเอนเอียงไปทาง Size Up ตัวที่ถืออยู่แล้ว (ดูเงื่อนไข Size Up ด้านล่าง) มากกว่าเปิดตัวใหม่ ยกเว้นตัวใหม่ conviction สูงกว่าตัวที่แย่สุดใน 5 ตัวเดิมชัดเจน
-> - daily-brief ควรเตือนถ้า Holdings กำลังจะเกิน 5 ตัวจากการซื้อใหม่
-> - **🎯 ตัวใหม่ที่จะเปิด Holdings ต้องเป็น 🟢 Buy เท่านั้น (2026-08-04)** — ไม่รับ Starter Position/Watch/Provisional สำหรับการเปิดตัวใหม่อีกต่อไป (Starter เคยใช้ได้ แต่ยกระดับมาตรฐานขึ้นเพื่อคุณภาพของ 5 สล็อต) — ถ้า Watchlist ไม่มีตัวไหนเป็น Buy เต็มรูปแบบ (Cheap + ≥4/5 confirmed + thesis แข็ง, ไม่มี Second Opinion flag ค้าง) → **เอนไปทาง Size Up ตัวเดิมที่ยัง Buy/Starter thesis ✅ อยู่ก่อน หรือถือเงินสดรอ** ไม่ต้องฝืนเปิดตัวใหม่ที่ยัง Provisional/มี second-opinion เตือน
-
-**2026-07-15 Recalibrate Kill/TP ให้ตรง aggressive growth style (เดิมเป็นค่าตกค้างจากยุค quality-compounder เป้า 15-20%/ปี):**
-> - **Kill zone widen -15% → -20%** สำหรับตัว growth แท้ (GWRE/PLTR/AVGO) — เหตุผล: หุ้น growth ผันผวนกว่า defensive เดิมมาก (AVGO เคยร่วง -3.98% ในวันเดียวจาก noise ไม่ใช่ thesis พัง) -15% แบบเดิมเสี่ยง whipsaw ออกจาก position ที่ thesis ยังดีอยู่ตอน correction ปกติ | **V ไม่ปรับ** (คง -15% เดิม เพราะเป็น legacy defensive holding ที่กำลังจะพิจารณาขายผ่าน style-mismatch อยู่แล้ว ไม่ใช่ตัวที่จะ compound ต่อ)
-> - **TP1/TP2 เปลี่ยนวิธีคิดจาก "valuation-anchored" → "return-target-anchored"** สำหรับ GWRE/PLTR/AVGO: TP1 (trim 30%) = **+50%** จากราคาซื้อ, TP2 (ขายส่วนใหญ่) = **+100%** จากราคาซื้อ — ให้ตรงกับเป้า 100%/ปี แทนที่จะ anchor กับ fair value เดิมที่ทำให้ trim เร็วเกินไป (เช่น GWRE TP1 เดิม +7% จากราคาปัจจุบัน — แคบเกินไปมาก) | **V ไม่ปรับ** (คง TP เดิม)
-> - ถ้าราคาแตะ fair value/analyst target (MS FV เดิม) ก่อนถึง TP ใหม่ — ยังใช้เป็นจุดพิจารณา trim เพิ่มได้ ไม่ต้องรอ TP เป๊ะ แต่ TP1/TP2 ใหม่คือเพดานเป้าหมายหลัก
+## 🎯 Investment Style (ผู้ใช้ยืนยัน 2026-12-24): ถือธุรกิจดีระยะยาว แบบกระจุก
+> แทนที่ "Aggressive Growth — Target 100%/ปี" (2026-07-14) และ Holdings Cap ≤5 (2026-08-04) ทั้งหมด | **ส่วนนี้เป็นแหล่งหลักของกฎสไตล์** ถ้าไฟล์อื่นหรือ log เก่าขัดกัน ให้ยึดตรงนี้
+> 1. **เป้าหมาย:** ชนะ S&P 500 ในช่วง 3-5 ปี (ไม่ใช่ 100%/ปี)
+> 2. **ซื้อเมื่อ:** ผู้ใช้อธิบายได้เองใน 3 ประโยคว่าบริษัททำเงินอย่างไร ทำไมคู่แข่งแย่งยาก และราคาไม่แพงเกินไป
+> 3. **ถือ:** 3-5 ปีขึ้นไป | **เป้า 4 ตัว เพดาน 6 ตัว** | ทบทวน thesis หลังงบทุกไตรมาส
+> 4. **ขายเมื่อ:** เหตุผลที่ซื้อพังแล้ว (Kill Conditions ระดับ 🚨 หลัก) ไม่ใช่เพราะราคาขึ้นหรือลงถึงตัวเลขใด
+> 5. **ราคาลง 20% จากราคาซื้อ:** เป็นสัญญาณให้ทบทวน thesis ไม่ใช่สัญญาณขาย ("Kill Buffer" ในตาราง = ระยะห่างจากจุดทบทวนนี้)
+> 6. **ห้าม:** leverage, options หรือเงินที่ต้องใช้ใน 3-5 ปี
+>
+> **กฎจำนวนตัว:** ถือครบ 4 แล้วให้เอนไปทางเติมตัวเดิมที่ thesis ยังดีและราคาเหมาะสม; เปิดตัวที่ 5-6 ได้เมื่อดีกว่าตัวที่อ่อนสุดในพอร์ตชัดเจน; daily-brief เตือนถ้ากำลังจะเกิน 6 ตัว
+> **ตัวใหม่ต้องเป็น 🟢 Buy เท่านั้น** (คงกฎ 2026-08-04) ถ้าไม่มี ให้ถือเงินสดรอได้ ไม่ต้องฝืนซื้อ
+> **Growth bar ใน `/brief`:** revenue growth ≥15% YoY หรือ accelerating (ผู้ใช้ยืนยัน 2026-12-24, เดิม ≥30%) — ผล brief ก่อนวันนี้ใช้เกณฑ์ 30% ให้ประเมินใหม่เมื่อถึง Next Review ไม่ต้องรีบรันซ้ำทั้งหมด | Kill Conditions รายตัว (เช่น PLTR US Commercial <30%) เป็นเงื่อนไข thesis คนละเรื่อง ไม่เปลี่ยนตาม
 
 ---
 
@@ -124,9 +119,10 @@
 
 ## 🎯 Target & Exit Plan
 
-> daily-brief เช็คทุกวันว่าราคาถึง TP ไหมแล้วแจ้ง alert | TP = Take Profit (ขาย/trim บางส่วน)
+> **ตั้งแต่ 2026-12-24:** TP1/TP2 เป็น**จุดทบทวน valuation** ไม่ใช่คำสั่ง trim/ขาย (ตาม Investment Style ข้อ 4) — ข้อความ "trim 30%" / "ขายส่วนใหญ่" ในโน้ตรายตัวด้านล่างเป็นประวัติของกฎเดิม
+> daily-brief แจ้งเมื่อราคาถึง TP เพื่อให้ทบทวน
 
-| Ticker | TP1 — Trim 30% | TP2 — Sell ส่วนใหญ่ | Time Horizon | Re-evaluate เมื่อ |
+| Ticker | TP1 — จุดทบทวน 1 | TP2 — จุดทบทวน 2 | Time Horizon | Re-evaluate เมื่อ |
 |--------|----------------|----------------|--------------|-------------------|
 | GWRE | 🔧 **$172.42** (+60%, ปรับขึ้นจาก +50% เดิม, manual 2026-08-07) | **$215.52** (+100%) | ถึง Q4 FY26 earnings | Q4 FY26 earnings Sep 2026 |
 | PLTR | ~~$177.00~~ → **🔧 $233.85 (Confirmed)** | ~~$236.00~~ → **🔧 $311.80 (Confirmed)** | 2–3 ปี | ~~Q3 2026 earnings~~ ✅ เช็คแล้ว 2026-11-06 (คง TP) → Q4 2026 earnings (~ก.พ. 2027) |
@@ -139,17 +135,8 @@
 | ~~CME~~ | ~~$310~~ | ~~$340~~ | ✅ **ขายแล้ว Jun 23** | loss -15.14% realized |
 
 **หลักการ:**
-- **TP1** = trim 30% ของ position — lock กำไรบางส่วน ยังถือต่อ
-- **TP2** = ขายทั้งหมด — thesis realized หรือ valuation stretch เกินไป
-- **Time deadline** = ถ้าถึงเวลาแล้วราคายังไม่ขยับตาม thesis → re-evaluate ว่าจะถือต่อหรือไม่
-
-**🔧 Dynamic TP Reset (2026-07-15) — เฉพาะ GWRE/PLTR/AVGO (return-target ticker):**
-> ทุกครั้งที่ถึง "Re-evaluate เมื่อ" (earnings checkpoint ต่อตัว) ให้เช็คก่อนอย่างอื่นว่า TP ควรขยับไหม — **ห้ามปล่อย TP ตายตัวตลอดไป** เพราะ +50%/+100% เป็นแค่ตัวเลข return-target ไม่ได้ผูกกับ valuation:
-> 1. **Growth ยัง ≥30% YoY หรือ accelerating** (ผ่านเกณฑ์ปัจจุบัน) → **Reset ฐานใหม่จากราคา ณ วันนั้น**: TP1 ใหม่ = ราคาวันนั้น ×1.5, TP2 ใหม่ = ราคาวันนั้น ×2.0 (ให้ winner ที่ thesis ยังแรงวิ่งต่อได้อีกรอบ ไม่ตัดที่เพดานเดิม)
-> 2. **Growth ชะลอแต่ยังผ่านเกณฑ์** (≥30% แต่ไม่ accelerating) → **คง TP เดิมไว้** ไม่ต้อง reset ขึ้น ไม่ต้องลดลง
-> 3. **Fair Value ใหม่ (Morningstar/GuruFocus) ต่างจาก TP2 ที่คำนวณได้ >15%** → เอามาเป็นข้อมูลอ้างอิงประกอบการตัดสินใจ ไม่ override อัตโนมัติ (ให้ user ตัดสินใจว่าจะยึด FV หรือ return-target)
-> 4. **Growth ต่ำกว่าเกณฑ์จนเข้าข่าย Kill Condition** → ไม่ต้องพิจารณา TP เลย เพราะ Kill Condition มาก่อนอยู่แล้ว
-> - V ไม่ใช้กฎนี้ (TP คงที่เดิม เพราะเป็น legacy defensive ไม่ใช่ return-target ticker)
+- **ถึง TP1/TP2** = ทบทวนว่า thesis ยังอยู่ไหม และราคาแพงเกินธุรกิจไปมากหรือไม่ → ค่าเริ่มต้นคือถือต่อ ผู้ใช้ตัดสินใจเอง
+- **หลังงบทุกไตรมาส** = ทบทวน thesis เทียบ Kill Conditions ไม่ต้องเลื่อน TP อัตโนมัติ (ยกเลิก Dynamic TP Reset 2026-07-15)
 
 ### รายละเอียดต่อตัว
 
@@ -202,7 +189,7 @@
 
 ## Kill Conditions (เงื่อนไขที่ต้องพิจารณาขาย)
 
-> daily-brief เช็คทุกวัน — ถ้า trigger → แสดง 🚨 alert ทันที (ไม่ขายอัตโนมัติ แค่ alert)
+> daily-brief เช็คทุกวัน — 🚨 หลัก trigger = thesis อาจพัง แสดง 🚨 alert ทันที (ไม่ขายอัตโนมัติ) | ⚠️ เฝ้าระวัง รวมถึงราคาลง >20% = ทบทวน thesis ไม่ใช่สัญญาณขาย
 
 ### GWRE Kill Conditions
 - 🚨 **หลัก:** ARR growth ต่ำกว่า 15% YoY (ปัจจุบัน +19%) — SaaS thesis พัง
@@ -262,7 +249,7 @@
 
 ## Watchlist (สนใจแต่ยังไม่ซื้อ)
 
-**🔒 กฎ Final Check สำหรับ growth ไม่ผ่านเชิงโครงสร้าง (2026-08-20):** ticker ที่ Watch เพราะ growth ไม่ organic (มาจากราคาโภคภัณฑ์/M&A) หรือ mature business ต่ำกว่า 30% YoY ถาวร — เมื่อถึง Next Review ครั้งถัดไปให้รัน `/brief` เช็คครั้งสุดท้าย ถ้ายังไม่ผ่านเกณฑ์ growth → **เอาออกจาก Watchlist ทันที** (ไม่ต่อ stale date เรื่อยๆ) ตัวที่เข้าเกณฑ์นี้ (มาร์ค "FINAL" ใน Next Review): COP, AFRM, APP, ALB — **CVX, WELL ผ่าน Final Check แล้ว (Fail) → ลบออกจาก Watchlist 2026-09-16** ดูรายละเอียดด้านล่าง — **IOT ถอดออกจากลิสต์นี้ 2026-09-04** (Q2 FY27 actual +30% YoY confirmed organic growth, ไม่ใช่ mature/non-organic อีกต่อไป — ดู /brief 2026-09-04) — **RGLD ถอดออกจากลิสต์นี้ 2026-09-11** (พบว่า brief 2026-08-13 ใช้ตัวเลข GEO ผิด — ตัวจริงจาก SEC 8-K คือ GEO +56.5% YoY ไม่ใช่ +8%, ex-M&A revenue growth +79.8% YoY ผ่านเกณฑ์ 30% ชัดเจน ไม่ใช่ commodity-price/M&A mirage ตามที่เข้าใจผิด — ดู /brief 2026-09-11)
+**🔒 กฎ Final Check สำหรับ growth ไม่ผ่านเชิงโครงสร้าง (2026-08-20):** ticker ที่ Watch เพราะ growth ไม่ organic (มาจากราคาโภคภัณฑ์/M&A) หรือ mature business ต่ำกว่า 15% YoY ถาวร (เกณฑ์ใหม่ 2026-12-24 เดิม 30%) — เมื่อถึง Next Review ครั้งถัดไปให้รัน `/brief` เช็คครั้งสุดท้าย ถ้ายังไม่ผ่านเกณฑ์ growth → **เอาออกจาก Watchlist ทันที** (ไม่ต่อ stale date เรื่อยๆ) ตัวที่เข้าเกณฑ์นี้ (มาร์ค "FINAL" ใน Next Review): COP, AFRM, APP, ALB — **CVX, WELL ผ่าน Final Check แล้ว (Fail) → ลบออกจาก Watchlist 2026-09-16** ดูรายละเอียดด้านล่าง — **IOT ถอดออกจากลิสต์นี้ 2026-09-04** (Q2 FY27 actual +30% YoY confirmed organic growth, ไม่ใช่ mature/non-organic อีกต่อไป — ดู /brief 2026-09-04) — **RGLD ถอดออกจากลิสต์นี้ 2026-09-11** (พบว่า brief 2026-08-13 ใช้ตัวเลข GEO ผิด — ตัวจริงจาก SEC 8-K คือ GEO +56.5% YoY ไม่ใช่ +8%, ex-M&A revenue growth +79.8% YoY ผ่านเกณฑ์ 30% ชัดเจน ไม่ใช่ commodity-price/M&A mirage ตามที่เข้าใจผิด — ดู /brief 2026-09-11)
 
 > 📦 Log Market Scan / brief รายวันและบันทึกการลบหุ้นหลัง Final Check (2026-08-23 → 2026-09-29: COST, SYK, RTX, EOG, CVX, WELL, COP, ALB, MDB ฯลฯ) ย้ายไป [archive/portfolio-watchlist-scan-log-2026-09.md](archive/portfolio-watchlist-scan-log-2026-09.md) — เก็บเฉพาะรอบล่าสุดไว้ที่นี่
 >

@@ -5,13 +5,14 @@ description: วิเคราะห์หุ้นรายตัว — 4 Lay
 
 # /brief [TICKER ...] — Company Brief
 
-## 🎯 Investment Style: Aggressive Growth — Target 100%/ปี
+## 🎯 Investment Style: ถือธุรกิจดีระยะยาว แบบกระจุก (2026-12-24)
 
-พอร์ตนี้เปลี่ยนจาก quality-compounder แบบกระจายเป็น **aggressive growth แบบ concentrate** (2026-07-14) — เป้าหมายผลตอบแทน 100%/ปี ไม่ใช่ 15-20%/ปีแบบเดิม
-- **Growth bar สูงขึ้น:** เกณฑ์ revenue growth ใน Layer 2 ยกจาก ≥15% → **≥30% YoY หรือ accelerating**
-- **Concentration:** โน้มเอียงไปทาง position ใหญ่ในตัวที่ conviction สูงสุด แทนกระจายเท่าๆ กันหลายตัว — ตัวที่ growth ช้ากว่า (defensive/quality แบบเดิม) ควร flag ว่าอาจไม่ match style ใหม่แล้ว แม้ thesis จะยังไม่พัง
-- **Kill zone คงเดิมที่ -15%** จากราคาซื้อ — ไม่ขยายแม้หุ้น growth จะผันผวนกว่า (risk control ยังเข้มเท่าเดิม)
-- Time horizon สั้นลง — re-evaluate ทุกไตรมาส ไม่รอ 2-5 ปีแบบเดิม
+กฎเต็มอยู่ที่ `portfolio.md` หัวข้อ Investment Style (แหล่งหลัก) — สรุป:
+- **เป้าหมาย:** ชนะ S&P 500 ในช่วง 3-5 ปี ไม่ใช่ 100%/ปี
+- **ถือ** 3-5 ปีขึ้นไป เป้า 4 ตัว เพดาน 6 ตัว ทบทวนหลังงบทุกไตรมาส
+- **ขายเมื่อ thesis พัง** — ราคาลง 20% จากราคาซื้อ = ทบทวน ไม่ใช่ขาย
+- **ห้าม** leverage / options
+- **Growth bar Layer 2:** ≥15% YoY หรือ accelerating (เดิม ≥30% จนถึง 2026-12-24)
 
 ## Input
 ```
@@ -122,7 +123,7 @@ curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" "https://quotes-gw.webull
 
 **วิธีใช้ Webull data (2026-09-22):**
 - **Forward P/E:** ใส่เป็นบรรทัดเสริมใน Layer 3 (Valuation) เท่านั้น เขียนกำกับว่า "Webull forward P/E [X.Xx]" — **ไม่นับเป็นแหล่งที่ 3 ในกฎ 2-ใน-3** (ไม่ใช่ fair-value/DCF แบบ Morningstar/GuruFocus/conquest เป็นแค่ multiple เฉยๆ) ใช้เป็นข้อมูลประกอบให้ user เห็นภาพเพิ่มเท่านั้น
-- **estimateEarningsDate:** ใช้แทน/เสริมการหาวันที่ earnings ถัดไปแทน WebSearch (เชื่อถือได้กว่าเพราะเป็นตัวเลขจาก exchange โดยตรง) — ถ้าตรงกับวันที่รัน `/brief` หรือ `/daily-brief` ให้ trigger Dynamic TP Reset check ตามปกติ
+- **estimateEarningsDate:** ใช้แทน/เสริมการหาวันที่ earnings ถัดไปแทน WebSearch (เชื่อถือได้กว่าเพราะเป็นตัวเลขจาก exchange โดยตรง) — ถ้าตรงกับวันที่รัน `/brief` หรือ `/daily-brief` ให้ trigger Thesis Review หลังงบ ตามปกติ
 - **Capital flow:** เป็น **snapshot วันเดียว ผันผวนสูง ห้ามใช้ฟันธง Layer ใดๆ** ใส่เป็นข้อมูลประกอบใน Bull/Bear ได้เฉพาะเมื่อเข้าเงื่อนไข: major flow (large+superLarge net) กับ retail flow สวนทางกันชัดเจน (เช่น สถาบันซื้อสุทธิขณะราคาลง หรือสถาบันขายสุทธิขณะราคาขึ้น) — ถ้าทิศทางเดียวกับราคาปกติ ไม่ต้องพูดถึง (เป็น noise ไม่ใช่สัญญาณ)
 
 ### ⚠️ Insider Selling — ต้องผ่าน materiality filter ก่อนนับเป็น Bear Case
@@ -179,7 +180,7 @@ FCF ติดลบมี 2 สาเหตุที่ต่างกันม�
 ```
 1. โตได้อีก 5–10 ปีไหม?
 2. TAM ใหญ่กว่า market cap ≥5x ไหม?
-3. Revenue growth ≥30% YoY หรือ accelerating? (ยกจาก ≥15% เดิม — ตาม aggressive growth style เป้า 100%/ปี)
+3. Revenue growth ≥15% YoY หรือ accelerating?
 4. Competitive advantage ยั่งยืนอีก 10 ปี?
 5. บริษัทนี้มีโอกาสเป็นผู้นำอุตสาหกรรมต่อเนื่องอีก 10 ปีหรือไม่? (ตอบจาก market share trend, R&D moat, competitive positioning — ไม่ใช่การคาดเดา)
 ```
@@ -222,7 +223,13 @@ FCF ติดลบมี 2 สาเหตุที่ต่างกันม�
 
 และให้ Layer 4 Action โน้มเอียงไปทาง Provisional/Watch แทนการฟันธง Buy หรือ Avoid ด้วยเหตุผลด้าน valuation เพียงอย่างเดียว (ยังใช้เหตุผลจาก Layer 1/2 ฟันธงได้ตามปกติ)
 
-**หมายเหตุ:** ขั้นนี้ใช้เฉพาะเมื่อ Morningstar/GuruFocus ขัดแย้งกันจริง (>30-40%) — ถ้าสองแหล่งแรกตรงกันอยู่แล้วไม่ต้องเรียก conquest เพิ่ม (ประหยัดเวลา/token)
+**หมายเหตุ:** ขั้นนี้ใช้เมื่อ Morningstar/GuruFocus ขัดแย้งกันจริง (>30-40%) **หรือเมื่อไม่มี fair value ที่ใช้ได้ (ดูกฎด้านล่าง)** — ถ้าสองแหล่งแรกตรงกันอยู่แล้วไม่ต้องเรียก conquest เพิ่ม (ประหยัดเวลา/token)
+
+**🆕 เรียก `conquest` ตอนไม่มี fair value (2026-10-03):** เจอเคสจริงใน /brief AUGO/TEX/IOVA/FIGR/RYTM — Morningstar อยู่หลัง paywall/ไม่มี analyst coverage และ GuruFocus บางตัวไม่มี GF Value หรือเป็นข้อมูลเก่า ทำให้ Layer 3 กลายเป็น ⚪ Unknown ซ้ำๆ → ต้องเรียก `conquest` (synchronous, ต้อง save brief file ที่มี raw fundamentals ก่อนตาม step 6) เมื่อเข้า**ข้อใดข้อหนึ่ง**:
+- **ไม่มี FV ที่ใช้ได้เลย** — Morningstar ไม่พบ (ค้นซ้ำเจาะจงแล้วตามกฎ ⚪ ด้านบน) **และ** GF Value ไม่มี/unavailable
+- **มี FV แหล่งเดียวและเชื่อถือไม่ได้** — เช่น GF Value stale (ราคา/วันที่ใน snippet ไม่ตรงปัจจุบัน) หรือเป็น quant-only
+**ข้ามขั้นนี้ได้ (ประหยัด token) ถ้า:** Layer 1 มี ❌ confirmed อยู่แล้ว (Action = Avoid ไม่ว่า valuation จะเป็นอะไร) — ให้เขียนใน Layer 3 ว่า "ไม่เรียก conquest เพราะ Avoid จาก Layer 1"
+**ข้อจำกัดของผลลัพธ์ (ห้ามเกินกว่านี้):** ถ้ามี conquest เป็นแหล่งเดียว จะใช้กฎ 2-ใน-3 ไม่ได้ → ระบุ bucket จาก conquest พร้อมกำกับ **"single-source (conquest DCF เท่านั้น)"** เสมอ ห้ามฟันธง Cheap/Expensive เด็ดขาด และ Action ห้ามสูงกว่า Watch (Provisional) จนกว่าจะมี FV ตัวที่ 2 ยืนยัน — ถ้า conquest คำนวณไม่ได้ (ไม่มี raw fundamentals พอ เช่น biotech ที่ยังขาดทุน) ให้ agent ตอบตรงๆ ว่า "คำนวณไม่ได้เพราะ..." แล้วสรุป ⚪ Inconclusive ตามเดิม ห้ามฝืนประมาณตัวเลข
 
 **Layer 4: Action**
 
@@ -292,7 +299,7 @@ FCF ติดลบมี 2 สาเหตุที่ต่างกันม�
 3. **เรื่องน่ากังวล (แจกแจงทีละประเด็น):** [2-4 อย่างจาก Bear Case ข้างบน — เช่น capex พุ่ง, ตัวเลขที่โดนผลกระทบ (FCF/margin), ความเสี่ยงจาก business model หรือ moat]
 4. **เช็ค Valuation แบบเจาะข้อเท็จจริง:** [ไม่ดู P/E ผิวเผินอย่างเดียว — ปรับ one-time item ออกถ้ามี เทียบกับ historical range/Fair Value จาก Layer 3]
 5. **Moat/Bull Case:** [จุดแข็งจาก Bull Case ข้างบน — จะใช้ 7 Powers framing หรือ Core-vs-Satellite ก็ได้ถ้าเข้ากับหุ้นตัวนี้]
-6. **สรุปความเห็นส่วนตัวชัดเจน:** [จะซื้อไหม/ยังไม่ซื้อ พร้อมเหตุผล 1 ประโยค — มุมมองต่อ **ตัวหุ้นเอง** แบบ standalone ห้ามเอาเกณฑ์เฉพาะพอร์ตนี้ เช่น growth bar 30%/kill zone มาตัดสินว่าหุ้น "ดีหรือแย่" ดู `feedback-dont-overfilter-portfolio-rules` memory]
+6. **สรุปความเห็นส่วนตัวชัดเจน:** [จะซื้อไหม/ยังไม่ซื้อ พร้อมเหตุผล 1 ประโยค — มุมมองต่อ **ตัวหุ้นเอง** แบบ standalone ห้ามเอาเกณฑ์เฉพาะพอร์ตนี้ เช่น growth bar 15%/kill zone มาตัดสินว่าหุ้น "ดีหรือแย่" ดู `feedback-dont-overfilter-portfolio-rules` memory]
 7. **ข้อกังวลรอง/เรื่องเสริม (ถ้ามี):** [ประเด็น qualitative ที่ไม่ใช่ตัวเลขโดยตรง เช่น culture องค์กร, ผู้บริหารลาออก, กฎหมาย/regulation]
 ```
 
@@ -447,6 +454,7 @@ git push origin main
 - Thesis killer ต้องเป็น 1 ข้อเท่านั้น
 - Bull/Bear แต่ละข้อต้องเป็น observable fact ไม่ใช่ wish
 - Action ต้องชัด 1 คำ (+ Provisional tag ถ้าเข้าเงื่อนไข) — ห้ามกำกวม
+- ถ้าไม่มี fair value ที่ใช้ได้ (Morningstar ไม่พบ + GF Value ไม่มี/stale) และ Layer 1 ไม่มี ❌ → เรียก `conquest` เป็นแหล่งเดียว (single-source, Action สูงสุด Watch Provisional) ดู 2026-10-03 ใน Layer 3
 - ถ้า Morningstar/GuruFocus ขัดแย้งกันมาก (>30-40%) → เรียก agent `conquest` หา DCF อิสระตัวที่ 3 ก่อน — ใช้เกณฑ์ **directional agreement** (2 ใน 3 แหล่งอยู่ bucket เดียวกัน Cheap/Fair/Expensive แม้ตัวเลขห่างกันมากก็ได้ — ไม่ใช้เกณฑ์ห่างกันไม่เกิน 15-20% แบบเดิม เพราะ conquest เป็น bottom-up DCF ตัวเลขจะไม่มีทางใกล้เคียง GuruFocus แม้ทิศทางตรงกัน) ระบุกำกับว่าแหล่งไหนเป็น outlier ถ้ายังกระจายกันคนละ bucket ทั้ง 3 → เขียน "Valuation Inconclusive" ห้ามฟันธง % จากแหล่งเดียว
 - Insider selling นับเป็น Bear Case ได้เฉพาะเมื่อผ่าน materiality filter ครบ 3 ข้อ (ผู้บริหารหลายคนขายพร้อมกัน + สัดส่วนมาก + ไม่มีคำอธิบายเป็น routine) — ถ้าไม่ครบให้ใส่แค่ factual note ใน Management ไม่ใช่ Bear Case
 - **Webull data (2026-09-22):** ใช้ได้แค่ 3 endpoint (`search/pc/tickers`, `stock/tickerRealTime/getQuote`, `stock/capitalflow/ticker`) — endpoint อื่นโดน `API_DISABLED` หมด ห้ามลองซ้ำ | forward P/E เป็นข้อมูลเสริมเท่านั้น **ไม่นับเป็นแหล่งที่ 3 ในกฎ 2-ใน-3** | Capital flow เป็น snapshot วันเดียวผันผวนสูง ห้ามใช้ฟันธง Layer ใดๆ ใส่ได้แค่เป็น factual note เมื่อ major flow สวนทาง retail ชัดเจนเท่านั้น

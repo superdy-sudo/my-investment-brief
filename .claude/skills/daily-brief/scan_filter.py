@@ -13,7 +13,7 @@
   UNCLEAR               อ่าน Action ไม่ออก — ต้องเปิดไฟล์อ่านเอง ห้ามสรุปว่า "ไม่มี"
   MENTIONED-NO-BRIEF    ไม่มีไฟล์ brief แต่มีชื่ออยู่ใน archive/knowledge/portfolio.md — แสดงไฟล์ที่พบ ให้เปิดดูบริบทก่อน
   NEVER-SEEN            ไม่เคยปรากฏเลย = New Candidate จริง
-                        (ถ้า mkt cap สูงมากแต่เพิ่งโผล่ ให้ตรวจก่อนว่าทำไมไม่เคยขึ้น — เช่น sales QoQ เพิ่งข้าม 30%)
+                        (ถ้า mkt cap สูงมากแต่เพิ่งโผล่ ให้ตรวจก่อนว่าทำไมไม่เคยขึ้น — เช่น sales QoQ เพิ่งข้าม 15%)
 """
 import re
 import subprocess

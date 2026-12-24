@@ -98,11 +98,11 @@ WebSearch ในระบบนี้มักคืนผลของวัน/
 - ราคาเปลี่ยน >3% → WebSearch หาสาเหตุ (ถ้าข่าวทั่วไปไม่ชัดเจน ลองเช็คเพิ่ม `ลงทุน Diary TICKER` / `The Dam Investor TICKER` / `The Investor's Podcast TICKER` — มุมมองเสริม ไม่ใช่ fact source ต้องระบุกำกับว่าเป็นความเห็นช่อง)
 - ที่เหลือ → fetch ราคาอย่างเดียว ไม่ search news
 
-**⚠️ Dynamic TP Reset check — เฉพาะตัวที่มี earnings วันนี้ (GWRE/PLTR/AVGO เท่านั้น, ไม่ใช่ V):**
-ถ้าวันนี้ตรงกับ "Re-evaluate เมื่อ" ของ ticker นั้นใน portfolio.md (earnings checkpoint) ให้เช็คตามกฎ "Dynamic TP Reset" ใน portfolio.md ก่อนตอบคำถามอื่น:
-- Growth ยัง ≥30% YoY หรือ accelerating → reset TP1/TP2 ใหม่จากราคาวันนี้ (×1.5 / ×2.0) แล้วอัปเดต portfolio.md + knowledge/[TICKER].md
-- Growth ชะลอแต่ยังผ่าน ≥30% → คง TP เดิม ไม่ต้องแก้ไฟล์
-- ถ้า reset เกิดขึ้น → แจ้งใน output ด้วยบรรทัด "🔧 TP Reset: [TICKER] TP1/TP2 ใหม่ $X/$Y (จาก growth ยังผ่านเกณฑ์ ณ earnings วันนี้)"
+**⚠️ Thesis Review หลังงบ — เฉพาะ Holdings ที่มี earnings วันนี้ (2026-12-24 แทน Dynamic TP Reset):**
+ถ้าวันนี้ตรงกับ "Re-evaluate เมื่อ" ของ ticker นั้นใน portfolio.md ให้ทบทวนก่อนตอบคำถามอื่น:
+- เทียบตัวเลขงบกับ Kill Conditions ของตัวนั้น → thesis ยังอยู่ / อ่อนลง / พัง (🚨)
+- ไม่เลื่อน TP1/TP2 อัตโนมัติ — เป็นแค่จุดทบทวน valuation ไม่ใช่คำสั่งขาย
+- แจ้งใน output ด้วยบรรทัด "🔎 Thesis Review: [TICKER] [ผล] — [เหตุผล 1 ประโยค]"
 
 **Market (WebSearch 1 ครั้ง):**
 - S&P, NASDAQ, VIX, 10Y Yield
@@ -141,11 +141,11 @@ WebSearch ในระบบนี้มักคืนผลของวัน/
 ใช้ Finviz screener ผ่าน Bash curl (ทดสอบแล้วว่าใช้ได้โดยไม่ต้อง login/paywall — ต้องใส่ User-Agent) — **ดึง 10 หน้า (~200 ตัว) เรียงตาม market cap มากไปน้อย** ห้ามปล่อย default sort (ตัวอักษร A-Z) เพราะจะได้ list ที่ bias ไปทางชื่อขึ้นต้นด้วย A-C ไม่สะท้อนหุ้นที่น่าสนใจจริง — **ขยายจาก 5 หน้าเดิมเป็น 10 หน้า (2026-09-08)** เพราะ pool ของหุ้นที่ผ่านเกณฑ์หมดต่อเนื่องหลายวันติดกัน (ทุก ticker ใน 5 หน้าเดิมถูก briefed ไปแล้วทั้งหมด) — ก้าวลึกลงไปหา mkt cap เล็กลงที่ยังไม่เคย briefed (⚠️ หุ้นในหน้าท้ายๆ mkt cap เล็กลง ผันผวนสูงขึ้น เป็น trade-off ที่ยอมรับได้):
 ```bash
 for r in "" "&r=21" "&r=41" "&r=61" "&r=81" "&r=101" "&r=121" "&r=141" "&r=161" "&r=181"; do
-  curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_o30,geo_usa,sh_avgvol_o500,sh_price_o5&o=-marketcap${r}&ft=4"
+  curl -sL -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" "https://finviz.com/screener.ashx?v=111&f=cap_midover,fa_salesqoq_o15,geo_usa,sh_avgvol_o500,sh_price_o5&o=-marketcap${r}&ft=4"
 done | grep -oE 'quote\?t=[A-Z.\-]+&amp;b=1' | sed 's/quote?t=//;s/&amp;b=1//' | awk '!seen[$0]++'
 ```
 **ห้ามใช้ `sort -u`** — จะทำให้ list กลับไปเรียงตัวอักษรทิ้ง market cap order ที่ตั้งใจไว้ ใช้ `awk '!seen[$0]++'` แทน (dedupe แต่รักษาลำดับเดิม)
-Filter ที่ใช้: `cap_midover` (mkt cap ≥$2B กันหุ้นเล็ก/ผันผวนเกิน) + `fa_salesqoq_o30` (sales growth QoQ >30% — proxy ของ growth bar ≥30% YoY ใน portfolio.md) + `geo_usa` + `sh_avgvol_o500` (สภาพคล่องพอ) + `sh_price_o5` (กัน penny stock) + `o=-marketcap` (เรียง market cap มากไปน้อย — ได้หุ้นตัวใหญ่/รู้จักก่อน) — 20 ตัว/หน้า ดึง 10 หน้า (`r=21/41/.../181` = หน้า 2-10) รวม ~200 ตัว
+Filter ที่ใช้: `cap_midover` (mkt cap ≥$2B กันหุ้นเล็ก/ผันผวนเกิน) + `fa_salesqoq_o15` (sales growth QoQ >15% — proxy ของ growth bar ≥15% YoY ใน portfolio.md) + `geo_usa` + `sh_avgvol_o500` (สภาพคล่องพอ) + `sh_price_o5` (กัน penny stock) + `o=-marketcap` (เรียง market cap มากไปน้อย — ได้หุ้นตัวใหญ่/รู้จักก่อน) — 20 ตัว/หน้า ดึง 10 หน้า (`r=21/41/.../181` = หน้า 2-10) รวม ~200 ตัว
 
 **⚠️ ขั้นกรอง list ต้องรัน `scan_filter.py` เสมอ (2026-10-31) — ห้ามตัดตัวที่เคยมี brief ออกจากชื่อไฟล์อย่างเดียว:**
 ```bash
@@ -169,9 +169,9 @@ python .claude/skills/daily-brief/scan_filter.py < scan.txt
 
 **🔁 Avoid Recheck (2026-09-08)** — ตัดปัญหา "หุ้นเดิม Avoid ตลอดกาลแม้ fundamentals เปลี่ยนแล้ว" (ค้างคุยไว้ตั้งแต่ [[project-pending-market-scan-avoid-recheck]]) — ticker ที่เคย Avoid มีสิทธิ์กลับมาเป็น candidate ได้อีกครั้ง **เฉพาะเมื่อเข้าเงื่อนไขครบทั้ง 3 ข้อ:**
 
-1. **Avoid เดิมมาจาก Layer 2 (growth) เท่านั้น ไม่ใช่ Layer 1 (quality)** — เช็คจาก Layer 4 Action reason ในไฟล์ brief ล่าสุดของ ticker นั้น: ถ้า Layer 1 มี ❌ confirmed (No Moat, balance sheet แย่, FCF ติดลบไม่เข้า exception ฯลฯ) → **ไม่เข้าเกณฑ์ recheck ตลอดไป** (ปัญหาเชิงโครงสร้างไม่หายเองตามเวลา) เฉพาะ Avoid ที่มาจาก growth ไม่ผ่าน 30% bar เพียงอย่างเดียว (Layer 1 สะอาด) ถึงจะเข้าเกณฑ์นี้ได้
+1. **Avoid เดิมมาจาก Layer 2 (growth) เท่านั้น ไม่ใช่ Layer 1 (quality)** — เช็คจาก Layer 4 Action reason ในไฟล์ brief ล่าสุดของ ticker นั้น: ถ้า Layer 1 มี ❌ confirmed (No Moat, balance sheet แย่, FCF ติดลบไม่เข้า exception ฯลฯ) → **ไม่เข้าเกณฑ์ recheck ตลอดไป** (ปัญหาเชิงโครงสร้างไม่หายเองตามเวลา) เฉพาะ Avoid ที่มาจาก growth ไม่ผ่าน growth bar เพียงอย่างเดียว (Layer 1 สะอาด) ถึงจะเข้าเกณฑ์นี้ได้
 2. **ผ่านมาแล้ว ≥90 วัน (1 ไตรมาส) นับจากวันที่ brief ล่าสุด** — กันการเช็คซ้ำถี่เกินไปโดยไม่มีข้อมูลใหม่จริง (1 ไตรมาสคือรอบเวลาขั้นต่ำที่ growth rate จะเปลี่ยนแปลงมีนัยสำคัญ)
-3. **ปรากฏใน Finviz Market Scan ของวันนี้อีกครั้ง** (ผ่านเกณฑ์ `fa_salesqoq_o30` จริง) — นี่คือหลักฐานเชิงตัวเลขที่แข็งแรงอยู่แล้วว่า growth QoQ กลับมา >30% จริง ไม่ใช่แค่คาดเดา
+3. **ปรากฏใน Finviz Market Scan ของวันนี้อีกครั้ง** (ผ่านเกณฑ์ `fa_salesqoq_o15` จริง) — นี่คือหลักฐานเชิงตัวเลขที่แข็งแรงอยู่แล้วว่า growth QoQ >15% จริง ไม่ใช่แค่คาดเดา
 
 ถ้าเข้าเกณฑ์ครบ 3 ข้อ → ใส่ใน section แยกต่างหาก **"🔁 Avoid Recheck Candidates"** (ไม่ปนกับ New Candidates ปกติ เพื่อให้เห็นชัดว่าเป็นตัวที่เคย Avoid มาก่อน) พร้อมระบุวันที่ Avoid เดิมและเหตุผลเดิมสั้นๆ กำกับไว้เสมอ — แนะนำรัน `/brief TICKER` ซ้ำถ้าสนใจ เหมือน New Candidates ทุกประการ (ไม่ auto-upgrade เป็น Buy ทันที)
 
@@ -225,7 +225,7 @@ python .claude/skills/daily-brief/scan_filter.py < scan.txt
 
 ### 🏦 13F Quality-Fund Scan (2026-12-18) — แหล่งหา candidate เสริม (คนละมุมกับ Finviz)
 
-**เหตุผลที่เพิ่ม:** Finviz screener (`sales QoQ >30%`) ใช้ตัวเลขย้อนหลังอย่างเดียวและ pool ซ้ำกับที่ brief ไปแล้วเกือบหมด (2026-12-18 เหลือ New Candidate แค่ 1 ตัว) ส่วน CLAUDE.md ระบุ "Quality Fund 13F" เป็น primary screener มาตลอดแต่ไม่เคยถูก implement — scan นี้ดึง 13F-HR จาก SEC EDGAR [หลัก] ของ 9 กองทุน (quality: Berkshire, Fundsmith, Akre, Polen | growth: Baillie Gifford, Coatue, Altimeter, Durable, Lone Pine) แล้วหาหุ้นที่หลายกองทุนถือร่วมกัน หรือกองทุนเพิ่งซื้อ/เพิ่มสถานะ (NEW/ADD ≥20% shares)
+**เหตุผลที่เพิ่ม:** Finviz screener (`sales QoQ >15%` ตั้งแต่ 2026-12-24 เดิม >30%) ใช้ตัวเลขย้อนหลังอย่างเดียวและ pool ซ้ำกับที่ brief ไปแล้วเกือบหมด (2026-12-18 เหลือ New Candidate แค่ 1 ตัว) ส่วน CLAUDE.md ระบุ "Quality Fund 13F" เป็น primary screener มาตลอดแต่ไม่เคยถูก implement — scan นี้ดึง 13F-HR จาก SEC EDGAR [หลัก] ของ 9 กองทุน (quality: Berkshire, Fundsmith, Akre, Polen | growth: Baillie Gifford, Coatue, Altimeter, Durable, Lone Pine) แล้วหาหุ้นที่หลายกองทุนถือร่วมกัน หรือกองทุนเพิ่งซื้อ/เพิ่มสถานะ (NEW/ADD ≥20% shares)
 
 ```bash
 python .claude/skills/daily-brief/scan_13f.py --classify     # ใช้ cache ใน .claude/state/13f-cache.json; ดึงใหม่เฉพาะเมื่อมี 13F-HR ฉบับใหม่
@@ -250,7 +250,7 @@ python .claude/skills/daily-brief/scan_13f.py --classify     # ใช้ cache �
 [TICKER] $XXX [+X%]
 ├─ Thesis เปลี่ยนไหม?     ✅ No change / ⚠️ [อะไรเปลี่ยน]
 ├─ Valuation เปลี่ยนไหม?  ✅ Fair / ⚠️ Expensive / 🟢 Cheap
-├─ Entry/Exit Zone?        ✅ ถืออยู่ (buffer X%) / 🚨 Kill ใกล้ / 🎯 TP1 ใกล้
+├─ Entry/Exit Zone?        ✅ ถืออยู่ (buffer X%) / ⚠️ ใกล้จุดทบทวน -20% / 🎯 ใกล้ TP1 (ทบทวน)
 └─ Action วันนี้           Hold / Watch / ⚠️ Review
 ```
 
@@ -258,7 +258,7 @@ python .claude/skills/daily-brief/scan_13f.py --classify     # ใช้ cache �
 - Thesis: No change +3 / Improved +4 / Weakened +1
 - Valuation: Cheap +3 / Fair +2 / Expensive +1
 - Zone: buffer >10% หรือถือปกติ +2 / ใกล้ TP +2 / ใกล้ Kill +0
-- Growth bar (revenue growth ≥30% YoY ตาม style ปัจจุบัน) ผ่าน +1 / ไม่ผ่าน +0
+- Growth bar (revenue growth ≥15% YoY ตาม style ปัจจุบัน) ผ่าน +1 / ไม่ผ่าน +0
 
 ### 3. Top Pick
 
@@ -307,7 +307,7 @@ Section ถาวรทุก Full Brief — สรุป 1 บรรทัด/t
 
 - **Tier 1 — Buy/Starter อยู่แล้ว (ผ่าน 4-Layer มาแล้ว โอกาสสูงสุด):** เรียงย่อยตาม (a) ใกล้ full-Buy แค่ไหน (Buy-Provisional > Starter ที่ราคาใกล้ entry zone/valuation ใกล้ Cheap > Starter ที่ยังติดเงื่อนไขอื่นค้าง เช่น Second Opinion ไม่ผ่าน) แล้วค่อย (b) วันที่ catalyst ใกล้สุด
 - **Tier 2 — Watch แต่ Valuation Inconclusive (สองแหล่งต่างกันแต่ยังไม่ปิดประตู Buy):** เรียงตามวันที่ catalyst ใกล้สุด — โอกาสเป็น Buy ขึ้นกับว่า valuation จะบรรจบไปทางถูกไหม
-- **Tier 3 — Watch ที่ growth/valuation ไม่ผ่านเกณฑ์เชิงโครงสร้าง (เช่น growth <30% YoY แบบถาวรของธุรกิจ หรือ premium สูงมากต้องรอ correction ใหญ่):** โอกาสต่ำสุดเสมอไม่ว่า catalyst จะใกล้แค่ไหน เพราะวันที่ไม่ได้แก้ปัญหาเชิงโครงสร้าง — วางท้ายตารางเสมอ
+- **Tier 3 — Watch ที่ growth/valuation ไม่ผ่านเกณฑ์เชิงโครงสร้าง (เช่น growth <15% YoY แบบถาวรของธุรกิจ หรือ premium สูงมากต้องรอ correction ใหญ่):** โอกาสต่ำสุดเสมอไม่ว่า catalyst จะใกล้แค่ไหน เพราะวันที่ไม่ได้แก้ปัญหาเชิงโครงสร้าง — วางท้ายตารางเสมอ
 
 ใส่ tier label กำกับสั้นๆ ในบรรทัดด้วย (🟢 ใกล้ Buy / 🟡 Inconclusive / ⚪ โครงสร้างไม่ผ่าน) ให้ user เห็นเหตุผลของอันดับทันที
 
@@ -403,7 +403,7 @@ Comment ระบบ: [thesis ตัวไหนเปลี่ยนหรื�
 
 **ไม่ต้องทำทุกวัน** — วันที่ไม่มีอะไรเปลี่ยน (ราคาขยับปกติ, thesis ทุกตัว No Change) ข้ามขั้นนี้ไปเลย ไปที่ step 5 ตรงๆ
 
-**เรียก `vera`** (`subagent_type: vera`, synchronous) เมื่อเข้าเงื่อนไขข้อใดข้อหนึ่ง: 🔧 TP Reset เกิดขึ้น, Top Pick เปลี่ยนตัว/หลุดจาก Buy-Starter, หรือมี 🚨 Kill Condition trigger — ให้อ่าน output แบบ draft ที่กำลังจะส่งแล้วเช็ค math consistency (kill buffer, P&L %, TP ใหม่คำนวณถูกไหม) ก่อน save จริง — ถ้าเจอ 🔴 issue ต้องแก้ก่อนไป step 5
+**เรียก `vera`** (`subagent_type: vera`, synchronous) เมื่อเข้าเงื่อนไขข้อใดข้อหนึ่ง: 🔎 Thesis Review หลังงบสรุปว่าอ่อนลง/พัง, Top Pick เปลี่ยนตัว/หลุดจาก Buy-Starter, หรือมี 🚨 Kill Condition trigger — ให้อ่าน output แบบ draft ที่กำลังจะส่งแล้วเช็ค math consistency (kill buffer, P&L %, TP ใหม่คำนวณถูกไหม) ก่อน save จริง — ถ้าเจอ 🔴 issue ต้องแก้ก่อนไป step 5
 
 **เรียก `indy`** (`subagent_type: indy`, background ได้) เมื่อ Holding ตัวไหนตอบคำถาม "Thesis เปลี่ยนไหม?" เป็น ⚠️ (ไม่ใช่ ✅ No change) ในขั้นตอนที่ 2 — ให้เขียน atom entry ใหม่เข้า `knowledge/[TICKER].md` + sync `knowledge/INDEX.md` สรุปว่าอะไรเปลี่ยนไปจาก daily-brief วันนี้
 
@@ -539,7 +539,7 @@ Comment ระบบ: [thesis ตัวไหนเปลี่ยนหรื�
 2. Fetch ราคา Holdings + Top Pick ทั้งหมด
 3. คัดกรอง:
    - Size Up (แก้ 2026-09-04 — fair-value-based แทน cost-basis): ราคาปัจจุบันอยู่ในหรือต่ำกว่า Entry Zone ตาม fair value ล่าสุด (MS/GuruFocus จาก /brief ล่าสุด) + thesis ✅ หรือ Improved + kill buffer >10% — ดูเหตุผลเต็มใน portfolio.md Cash Reserve section
-   - เข้าใหม่: Watchlist ที่ราคาอยู่ใน entry zone **และ Layer 4 Action ล่าสุดจาก `/brief` ต้องเป็น 🟢 Buy เต็มรูปแบบเท่านั้น (2026-08-04)** — Starter Position/Watch/Provisional/มี Second Opinion flag ค้าง **ไม่นับเป็นตัวเลือก "เข้าใหม่" อีกต่อไป** ต่อให้ราคาจะอยู่ใน entry zone ก็ตาม — **เช็ค Holdings Cap ≤5 ตัวก่อนเสมอ** นับจำนวน ticker ใน Holdings table ปัจจุบัน ถ้าเต็ม 5 แล้ว → ห้ามแนะนำ "เข้าใหม่" เว้นแต่ตัวใหม่เป็น Buy เต็มรูปแบบและ conviction สูงกว่าตัวที่แย่สุดใน 5 ตัวเดิมชัดเจน (ถ้าเข้าเงื่อนไขนี้ ให้ระบุด้วยว่าแนะนำสลับตัวไหนออก) — ถ้าไม่มีตัวไหนเป็น Buy เต็มรูปแบบเลย → เอนไปทาง Size Up ตัวเดิม (ที่ยัง Buy/Starter thesis ✅) หรือถือเงินสดรอ ไม่ต้องฝืนหาตัวเข้าใหม่
+   - เข้าใหม่: Watchlist ที่ราคาอยู่ใน entry zone **และ Layer 4 Action ล่าสุดจาก `/brief` ต้องเป็น 🟢 Buy เต็มรูปแบบเท่านั้น (2026-08-04)** — Starter Position/Watch/Provisional/มี Second Opinion flag ค้าง **ไม่นับเป็นตัวเลือก "เข้าใหม่" อีกต่อไป** ต่อให้ราคาจะอยู่ใน entry zone ก็ตาม — **เช็ค Holdings Cap (เป้า 4 เพดาน 6 ตัว ตาม portfolio.md) ก่อนเสมอ** นับจำนวน ticker ใน Holdings table ปัจจุบัน ถ้าครบ 4 แล้ว → ห้ามแนะนำ "เข้าใหม่" เว้นแต่ตัวใหม่เป็น Buy เต็มรูปแบบและ conviction สูงกว่าตัวที่อ่อนสุดในพอร์ตชัดเจน (ถ้าครบ 6 แล้ว ต้องระบุด้วยว่าสลับตัวไหนออก) — ถ้าไม่มีตัวไหนเป็น Buy เต็มรูปแบบเลย → เอนไปทาง Size Up ตัวเดิม (ที่ยัง Buy/Starter thesis ✅) หรือถือเงินสดรอ ไม่ต้องฝืนหาตัวเข้าใหม่
 4. **Concentration Risk Check** (เฉพาะ Size Up ของ ticker ที่ถืออยู่แล้ว) — คำนวณ % ของพอร์ตรวมที่ ticker นั้นจะกลายเป็นหลัง top-up นี้ ถ้าเกิน 40% ให้เติม "⚠️ Concentration สูง — จะเป็น ~X% ของพอร์ต" ต่อท้ายคำแนะนำ (ไม่ใช่ Avoid อัตโนมัติ แค่เตือน เพราะ style นี้ยอมรับ concentration สูง)
 5. ตอบ:
 ```

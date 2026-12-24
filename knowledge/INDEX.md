@@ -4,7 +4,7 @@
 
 ## Holdings (active)
 
-| Ticker | สถานะล่าสุด | Moat | Growth bar (≥30% YoY) | ไฟล์ |
+| Ticker | สถานะล่าสุด | Moat | Growth bar (≥15% YoY ตั้งแต่ 2026-12-24; แถวเก่าใช้ 30%) | ไฟล์ |
 |--------|-------------|------|------------------------|------|
 | PLTR | [2026-11-06] 🟡 Q3 2026 earnings (8-K 11/2): revenue $2.313B +96% YoY (เร่งขึ้นจาก +93%), US Commercial $984M +148% YoY, FY26 guide raise +91% — แต่ ⚠️ leading indicator ชะลอ: TCV รวม +6% YoY (Q2 +49%), US Comm TCV +11% (Q2 +153%) ขณะ US Comm RDV +79% | ราคา $198 (10/29) → $158.10 (11/6) sell-the-news + ตลาดรวมร่วง 11/5 | ไม่ reset TP (คง TP1 $233.85/TP2 $311.80), Kill Condition ไม่ trigger — จับตา Q4 TCV | Narrow (Switching Cost + Intangible Assets) | ✅ ผ่านชัดเจน (US Commercial +148% YoY) | [PLTR.md](PLTR.md) |
 | AVGO | [2026-12-10] ✅ Thesis ดีขึ้น — Q4 FY2026 (8-K 12/9): revenue $35.442B +97% YoY (Q3 +86% เร่งขึ้น), AI semi $22.3B +245% YoY (Q3 +221%, beat guide $21.7B), VMware $8.908B +28%, FCF $13.344B (38%), dividend +11% เป็น $0.72 | Q1 FY27 guide revenue ~$38.7B (+100%), AI semi $26.0B | ราคาปิด 12/9 $316.37, AH ~$325.02 | Kill ไม่ trigger (buffer +6.2% ปิด / ~+9.2% AH) | ไม่ reset TP ตาม precedent 9/4 (reset จะหดเป้า) — คง TP1/TP2 $558.32/$744.42 | ยังไม่รัน FV ใหม่หลังงบ → Size-Up ยังไม่เข้าเกณฑ์ | Wide (XPU IP + VMware) | ✅ ผ่าน (AI rev +245%) | [AVGO.md](AVGO.md) |
