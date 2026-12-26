@@ -38,6 +38,10 @@
 > "Git สำหรับ Thesis" — บันทึกทุกครั้งที่ thesis เปลี่ยน daily-brief จะ prepend entry ใหม่
 > Format: `[วันที่] [🟢/🔴/🟡/⚪] [อะไรเปลี่ยน]`
 
+- [2026-12-26] 🟠 **/brief refresh → Watch (เดิม Avoid Prov); thesis ยังอยู่ แต่ราคาแพง:** รายได้ Q3 $2,313M +96% [หลัก XBRL], US Commercial +148% [รอง] → Kill ไม่ trigger
+  ⚠️ TCV ต่อรายได้ลดจาก 2.3 เหลือ 1.26 เท่าใน 1 ปี, TCV ฝั่งรัฐ ~−6% [อนุมาน]; CFO บอกว่าดีลสั้นลง แต่ไม่อธิบายฝั่งรัฐ | RPO $4.9B 0% QoQ [หลัก XBRL]
+  Valuation 🔴 Expensive 2/3 ที่ $208.16: MS $156 (11-10), DCF $57 (10 ปี $99–155) vs GF $237.93 (12-23) | TAM ⚠️ → ❌ (2.8x) | Morningstar moat Narrow → Wide [รอง ข้อมูลขัดกัน]
+  จับตา: งบ Q4 (~ก.พ. 2027) TCV, RPO, guide 2027 — ดู briefs/PLTR-2026-12-26.md
 - [2026-11-06] 🟡 **Q3 2026 earnings: revenue เร่งขึ้น แต่ leading indicator (TCV) ชะลอแรง — TP ไม่ reset, Kill Condition ไม่ trigger:** Revenue $2.313B +96% YoY (Q2 +93% = เร่งขึ้น) | US Commercial $984M +148% YoY (Q2 +149% = ชะลอเล็กน้อยมาก ยัง ≫30%) | FY26 revenue guide raise เป็น +91%, US Commercial guide ≥+143%
   ⚠️ TCV รวม $2.918B +6% YoY (Q2 +49% [รอง]) | US Commercial TCV $1.463B +11% YoY (Q2 +153% [รอง]) แต่ US Commercial RDV $6.517B +79% YoY
   ราคา: $198 (Oct 29) → ปิด $154.99 (Nov 5) → $158.10 (Nov 6 intraday) — เป็นผลรวม sell-the-news + ตลาดรวมร่วงแรง Nov 5 (S&P -4.36%, NASDAQ -5.52%)
