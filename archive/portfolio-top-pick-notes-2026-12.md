@@ -26,3 +26,6 @@
 
 <!-- moved 2026-12-26 by daily-brief -->
 > **📌 2026-12-22 (อังคาร ~10:16 ET — ราคา intraday ตลาดเปิด ~46 นาที; ปิด 12-21 final):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter (ไม่มี /brief ใหม่ตั้งแต่ brief-due 12-20: GKOS/HTFL Watch Prov, CAI/DY/WHD Avoid) | APH $76.96 (−2.84%) ยังต่ำกว่า GF $83.47 (Valuation Inconclusive)
+
+<!-- moved 2026-12-30 by daily-brief -->
+> **📌 2026-12-23 (พุธ ~07:25 ET ก่อนตลาดเปิด — ราคาปิด 12-22 final):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter (brief-due 12-22: ANT/LB/SHOP Watch Prov, XE/MELI Avoid) | APH ปิด 12-22 $77.50 (−2.16%) ยังต่ำกว่า GF $83.47 (Valuation Inconclusive)
