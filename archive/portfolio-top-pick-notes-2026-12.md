@@ -29,3 +29,6 @@
 
 <!-- moved 2026-12-30 by daily-brief -->
 > **📌 2026-12-23 (พุธ ~07:25 ET ก่อนตลาดเปิด — ราคาปิด 12-22 final):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter (brief-due 12-22: ANT/LB/SHOP Watch Prov, XE/MELI Avoid) | APH ปิด 12-22 $77.50 (−2.16%) ยังต่ำกว่า GF $83.47 (Valuation Inconclusive)
+
+<!-- moved 2026-12-31 by daily-brief -->
+> **📌 2026-12-26 (เสาร์ ตลาดปิด — ราคาปิดพฤหัส 12-24 ครึ่งวัน; 12-25 หยุดคริสต์มาส):** 🏆 **Top Pick: ไม่มี** — ไม่มี Watchlist ticker ที่ Action ล่าสุด = Buy/Starter (ไม่มี /brief ใหม่ตั้งแต่ 12-23) | APH ปิด $78.47 (+0.20%) Valuation Inconclusive คงเดิม
